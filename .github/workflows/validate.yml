@@ -1,0 +1,39 @@
+name: validate-queue
+on:
+  push:
+    paths: ['queue.json', 'posted.json', 'tools/**', 'v/**']
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none          # do not download the videos
+          sparse-checkout: |
+            tools
+            queue.json
+            posted.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Validate queue (schema, dupes, hashtags, dashes, files, already posted)
+        run: python3 tools/validate_queue.py
+      - name: Check the next 3 video URLs are live on Pages
+        run: |
+          python3 - <<'PY'
+          import json, sys, urllib.request
+          items = json.load(open('queue.json'))['items'][:3]
+          bad = []
+          for it in items:
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(it['url'], method='HEAD'), timeout=20)
+                  ok = r.status == 200
+              except Exception as e:
+                  ok = False
+              print(it['id'], 'OK' if ok else 'FAIL')
+              if not ok: bad.append(it['id'])
+          sys.exit(1 if bad else 0)
+          PY

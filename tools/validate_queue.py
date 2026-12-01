@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Validate queue.json before anything is posted.
+Hard errors (exit 1): schema, duplicate id/url/first line, >5 hashtags,
+long dashes, caption >2200 chars, missing video file, already-posted id.
+Warnings: hook lint (see tools/hook_lint.py)."""
+import json, os, re, subprocess, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from hook_lint import lint_hook
+
+BASE = 'https://luccasim68.github.io/osteoathletic-media/v/'
+def main():
+    q = json.load(open(os.path.join(ROOT, 'queue.json')))
+    items = q.get('items')
+    errs, warns = [], []
+    if not isinstance(items, list) or not items:
+        print('ERROR queue.items missing or empty'); return 1
+    posted = {}
+    pp = os.path.join(ROOT, 'posted.json')
+    if os.path.exists(pp):
+        posted = {p['id']: p for p in json.load(open(pp)).get('posted', []) if p.get('id')}
+    seen = {'id': {}, 'url': {}, 'first': {}}
+    # use the git index so this also works in a sparse checkout
+    tracked = set(subprocess.run(['git', '-C', ROOT, 'ls-files', 'v/'], capture_output=True, text=True).stdout.split())
+    posted_first = {p.get('first_line', '').lower() for p in (json.load(open(pp)).get('posted', []) if os.path.exists(pp) else [])}
+    for i, it in enumerate(items):
+        tag = it.get('id', f'#{i}')
+        for k in ('pos', 'id', 'url', 'caption'):
+            if k not in it: errs.append(f'{tag}: missing key {k}')
+        if errs and errs[-1].startswith(tag): continue
+        if it['pos'] != i + 1: errs.append(f'{tag}: pos {it["pos"]} != {i+1}')
+        if not re.fullmatch(r'OA-\d{3}', it['id']): errs.append(f'{tag}: bad id')
+        if it['url'] != BASE + it['id'] + '.mp4': errs.append(f'{tag}: url does not match id')
+        cap = it['caption']
+        first = cap.split('\n', 1)[0].strip()
+        for k, v in (('id', it['id']), ('url', it['url']), ('first', first.lower())):
+            if v in seen[k]: errs.append(f'{tag}: duplicate {k} (also {seen[k][v]})')
+            seen[k][v] = tag
+        tags = re.findall(r'#\w+', cap)
+        if len(tags) > 5: errs.append(f'{tag}: {len(tags)} hashtags (max 5)')
+        if len(set(tags)) != len(tags): errs.append(f'{tag}: repeated hashtag')
+        if re.search('[–—]', cap): errs.append(f'{tag}: long dash in caption')
+        if len(cap) > 2200: errs.append(f'{tag}: caption {len(cap)} chars (max 2200)')
+        if f'v/{it["id"]}.mp4' not in tracked:
+            errs.append(f'{tag}: v/{it["id"]}.mp4 not in repo')
+        if first.lower() in posted_first:
+            errs.append(f'{tag}: same caption line 1 already posted on Instagram')
+        if it['id'] in posted: errs.append(f'{tag}: already in posted.json, remove from queue')
+        for w in lint_hook(first): warns.append(f'{tag}: {w}')
+    for e in errs: print('ERROR', e)
+    for w in warns[:40]: print('WARN ', w)
+    if len(warns) > 40: print(f'WARN  ... {len(warns)-40} more')
+    print(f'{len(items)} items, {len(errs)} errors, {len(warns)} warnings')
+    return 1 if errs else 0
+if __name__ == '__main__': sys.exit(main())
