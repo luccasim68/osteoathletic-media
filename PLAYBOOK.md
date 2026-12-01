@@ -37,6 +37,7 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 | Retention | Promise needs the whole reel to pay off; key number at beat 3+ |
 
 ## Performance loop (weekly, Monday)
+1. Cadence: 1 reel per day at 00:30 Berlin (decided 2026-12-01). Review every Monday.
 1. Export the last 14 days of per-reel metrics from Windsor to `analytics/ig_posts_YYYY-MM-DD.csv`.
 2. `python3 tools/analyze.py analytics/<file>.csv`
 3. Tag the top and bottom reel with series, story shape, voice and hook type. Write one rule.
