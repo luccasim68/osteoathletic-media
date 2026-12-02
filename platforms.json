@@ -13,17 +13,17 @@
   "allowComment": null,
   "musicUsageConfirmed": null,
   "isAiGenerated": false,
-  "note": "Connected 2026-12-02 (canPublish true). privacyLevel/allowComment/musicUsageConfirmed are the creator's choice: set only from Lucca's explicit answer. Windsor TikTok stays unused (private-only, unverified URL domains)."
+  "note": "Connected 2026-12-02 (canPublish true). privacyLevel/allowComment/musicUsageConfirmed are the creator's choice: set only from Lucca's explicit answer. Windsor TikTok stays unused (private-only, unverified URL domains). Import test 2026-12-02: vidiq_video_upload from the Pages URL works (status ready, 0 credits)."
  },
  "youtube": {
   "enabled": false,
   "via": "windsor",
   "connector": "youtube",
-  "account_id": null,
+  "account_id": "145937",
   "category_id": "27",
   "privacy_status": "public",
   "made_for_kids": false,
-  "note": "Windsor upload_video (public URL, max 100 MB, 100 uploads/day). Needs the YouTube Brand Account connected in Windsor; then fill account_id from get_connectors."
+  "note": "Windsor upload_video (public URL, max 100 MB, 100 uploads/day). Channel \"Osteoathletic\" connected 2026-12-02, Windsor account id 145937."
  },
  "keyword_cta": {
   "enabled": false,
