@@ -7,16 +7,23 @@
  },
  "tiktok": {
   "enabled": false,
-  "via": "buffer",
-  "organization_id": "6b0f594ecac8b0d66984ce99",
-  "channel_id": null
+  "via": "vidiq",
+  "platformAccountId": "_000VhSRFCYwVv5iEG9RNf3xf_QSFi1Nt4Qj",
+  "privacyLevel": null,
+  "allowComment": null,
+  "musicUsageConfirmed": null,
+  "isAiGenerated": false,
+  "note": "Connected 2026-12-02 (canPublish true). privacyLevel/allowComment/musicUsageConfirmed are the creator's choice: set only from Lucca's explicit answer. Windsor TikTok stays unused (private-only, unverified URL domains)."
  },
  "youtube": {
   "enabled": false,
-  "via": "buffer",
-  "organization_id": "6b0f594ecac8b0d66984ce99",
-  "channel_id": null,
-  "categoryId": "27"
+  "via": "windsor",
+  "connector": "youtube",
+  "account_id": null,
+  "category_id": "27",
+  "privacy_status": "public",
+  "made_for_kids": false,
+  "note": "Windsor upload_video (public URL, max 100 MB, 100 uploads/day). Needs the YouTube Brand Account connected in Windsor; then fill account_id from get_connectors."
  },
  "keyword_cta": {
   "enabled": false,

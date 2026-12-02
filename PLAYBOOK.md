@@ -22,14 +22,14 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 ## Posting run (daily, 00:30 Berlin, only after Lucca's Go)
 Idempotent by design: a reel is never published twice on the same platform.
 1. `python3 tools/validate_queue.py` must exit 0. If not: stop, report, post nothing.
-2. Recovery first: any platform entry with status `publishing` is checked live (Instagram via Windsor get_data, TikTok/YouTube via Buffer list_posts). Live -> `published` with post id. Not live -> `failed`. Never re-publish without this check.
+2. Recovery first: any platform entry with status `publishing` is checked live (Instagram via Windsor get_data, TikTok via vidIQ vidiq_social_post_status, YouTube via Windsor get_data on the youtube connector). Live -> `published` with post id. Not live -> `failed`. Never re-publish without this check.
 3. For each enabled platform (instagram, tiktok, youtube): take the first queue item not yet published there.
 4. Write status `publishing` to posted.json, commit and push BEFORE calling the platform. If the push fails, do not publish. This is what prevents a double post when a run dies after a successful upload.
-5. Publish: Instagram via Windsor `create_video_post`; TikTok and YouTube via Buffer `create_post` (`shareNow`, YouTube `type: short`, category 27 Education).
+5. Publish: Instagram via Windsor `create_video_post`; YouTube Shorts via Windsor `upload_video` (public, category 27 Education, not made for kids); TikTok via vidIQ (`vidiq_video_upload` from the Pages URL, then `vidiq_social_post_draft_create` + `vidiq_social_post_publish`, with the creator settings stored in platforms.json).
 6. Success -> `published` + post id. Error -> wait 10 min, verify live, retry once, else `failed` with the error (no secrets). Commit after each platform.
 7. An item leaves queue.json only when it is published on every enabled platform.
 
-Not yet live (needs Lucca): TikTok and YouTube channels must be connected in Buffer (free plan: 3 channels, 10 scheduled posts each; we publish with shareNow, so the limit does not bite). Then set `enabled: true` and the `channel_id` in platforms.json.
+Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in vidIQ (canPublish true); the three creator settings still need Lucca's answer. YouTube must be connected in Windsor (Brand Account). Each platform switches on with `enabled: true` only after Lucca's Go.
 
 ## Caption rules (hard, enforced by the validator)
 - Max 5 hashtags, no repeats, only "-" (no long dashes, also in TikTok/YouTube text), max 2200 chars, unique line 1, YouTube title max 100 chars.
