@@ -8,7 +8,7 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 | `v/OA-NNN.mp4` | Final reels, served by GitHub Pages at `https://luccasim68.github.io/osteoathletic-media/v/OA-NNN.mp4` |
 | `queue.json` | Posting order. Per item: `caption` (Instagram), `tiktok_caption`, `yt_title`, `yt_description` |
 | `posted.json` | Publishing log with a status per platform (`publishing` / `published` / `failed`) and the platform post id |
-| `platforms.json` | Which platforms the daily run publishes to, and how (Windsor or Buffer, channel ids) |
+| `platforms.json` | Which platforms the daily run publishes to, and how (Windsor or vidIQ, account ids) |
 | `meta/reels.json` | Per reel: pillar, share motive, story shape, hook type, voice, duration, opener variant, experiments |
 | `experiments.json` | Experiment register E01-E07 (hypothesis, control, test, KPI, sample, result, decision) |
 | `analytics/*.csv` | Raw per-reel exports from Windsor (never typed by hand, never rewritten) |
