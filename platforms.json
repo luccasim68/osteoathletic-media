@@ -1,0 +1,30 @@
+{
+ "note": "Which platforms the daily run publishes to. Enable a platform only after its channel is connected and Lucca gave the Go.",
+ "instagram": {
+  "enabled": true,
+  "via": "windsor",
+  "account_id": "17841427056662315"
+ },
+ "tiktok": {
+  "enabled": false,
+  "via": "buffer",
+  "organization_id": "6b0f594ecac8b0d66984ce99",
+  "channel_id": null
+ },
+ "youtube": {
+  "enabled": false,
+  "via": "buffer",
+  "organization_id": "6b0f594ecac8b0d66984ce99",
+  "channel_id": null,
+  "categoryId": "27"
+ },
+ "keyword_cta": {
+  "enabled": false,
+  "keyword": "TEST",
+  "pillars": [
+   "body_tests"
+  ],
+  "line": "💬 Comment TEST and we will send you the free Osteoathletic 5 Test Card.",
+  "note": "Turn on only after the ManyChat flow for TEST is live. The daily run then puts this line before the hashtags for the listed pillars."
+ }
+}

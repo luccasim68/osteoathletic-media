@@ -1,46 +1,77 @@
-# osteoathletic posting playbook
+# osteoathletic playbook
 
-Living rules for the reel pipeline. Facts, hypotheses and recommendations are labelled.
+Living rules for the reel pipeline. Facts, hypotheses and recommendations are labelled. Scientific integrity overrides every growth goal: a weaker but accurate reel beats a misleading viral one.
 
 ## Files
 | Path | What it is |
 |---|---|
 | `v/OA-NNN.mp4` | Final reels, served by GitHub Pages at `https://luccasim68.github.io/osteoathletic-media/v/OA-NNN.mp4` |
-| `queue.json` | Posting order. Post `items[0]` next, then remove it from the queue |
-| `posted.json` | Every Instagram post (media_id, time, line 1, OA id). Source of truth for dedupe |
-| `analytics/*.csv` | Raw per-reel exports from Windsor (never typed by hand) |
+| `queue.json` | Posting order. Per item: `caption` (Instagram), `tiktok_caption`, `yt_title`, `yt_description` |
+| `posted.json` | Publishing log with a status per platform (`publishing` / `published` / `failed`) and the platform post id |
+| `platforms.json` | Which platforms the daily run publishes to, and how (Windsor or Buffer, channel ids) |
+| `meta/reels.json` | Per reel: pillar, share motive, story shape, hook type, voice, duration, opener variant, experiments |
+| `experiments.json` | Experiment register E01-E07 (hypothesis, control, test, KPI, sample, result, decision) |
+| `analytics/*.csv` | Raw per-reel exports from Windsor (never typed by hand, never rewritten) |
 | `tools/validate_queue.py` | Hard checks before posting. Runs in CI on every push |
 | `tools/hook_lint.py` | Rule-based warnings on caption line 1 |
-| `tools/analyze.py` | Per-reel score 0-100 from an analytics CSV |
-| `engine/` | Code backup of the render engine (specs, build, render, templates). No media, no secrets |
+| `tools/platform_captions.py` | Builds TikTok and YouTube text from the Instagram caption |
+| `tools/opener.sh` | Moving opening: frame 0 = cover, push-in 0-3 s, ease back by 3.6 s |
+| `tools/analyze.py` | 4 diagnostic scores per reel + medians by pillar, opener, voice, hook type |
+| `engine/` | Code backup of the render engine. No media, no secrets |
 
-## Posting run (one reel)
+## Posting run (daily, 00:30 Berlin, only after Lucca's Go)
+Idempotent by design: a reel is never published twice on the same platform.
 1. `python3 tools/validate_queue.py` must exit 0. If not: stop, report, post nothing.
-2. Take `items[0]`. Skip it if its id or caption line 1 is already in `posted.json`.
-3. HEAD the URL; must be 200.
-4. Publish via Windsor `create_video_post` (public, Instagram 17841427056662315).
-5. On success: append `{id, media_id, posted_utc, first_line}` to `posted.json`, drop the item from `queue.json`, commit.
-6. On failure: retry once after 10 minutes. Never retry a call that may have created a post: check the account's latest media first. Second failure: notify Lucca, stop.
+2. Recovery first: any platform entry with status `publishing` is checked live (Instagram via Windsor get_data, TikTok/YouTube via Buffer list_posts). Live -> `published` with post id. Not live -> `failed`. Never re-publish without this check.
+3. For each enabled platform (instagram, tiktok, youtube): take the first queue item not yet published there.
+4. Write status `publishing` to posted.json, commit and push BEFORE calling the platform. If the push fails, do not publish. This is what prevents a double post when a run dies after a successful upload.
+5. Publish: Instagram via Windsor `create_video_post`; TikTok and YouTube via Buffer `create_post` (`shareNow`, YouTube `type: short`, category 27 Education).
+6. Success -> `published` + post id. Error -> wait 10 min, verify live, retry once, else `failed` with the error (no secrets). Commit after each platform.
+7. An item leaves queue.json only when it is published on every enabled platform.
 
-## Caption rules (hard, enforced by validator)
-- Max 5 hashtags, no repeats, only "-" (no long dashes), max 2200 chars, unique line 1.
+Not yet live (needs Lucca): TikTok and YouTube channels must be connected in Buffer (free plan: 3 channels, 10 scheduled posts each; we publish with shareNow, so the limit does not bite). Then set `enabled: true` and the `channel_id` in platforms.json.
 
-## Hook rubric (score each 0-2 before voice generation; ship at 10+/14)
-| Criterion | 2 points when |
-|---|---|
-| Attention | First frame is moving and shows the claim as text in under 1 s |
-| Curiosity | Opens a gap the reel closes later (no answer in line 1) |
-| Clarity | One idea, under 12 spoken words, no jargon |
-| Emotional relevance | Touches a fear or wish 40+ viewers have (pain, falls, independence) |
-| Audience relevance | Names the viewer or their situation (after 40, your back, stairs) |
-| Credibility | A concrete number or body part, no hype words |
-| Retention | Promise needs the whole reel to pay off; key number at beat 3+ |
+## Caption rules (hard, enforced by the validator)
+- Max 5 hashtags, no repeats, only "-" (no long dashes, also in TikTok/YouTube text), max 2200 chars, unique line 1, YouTube title max 100 chars.
+- Line 1: hook with search words, max 125 chars, target about 60. Line 2: the concrete study result. Then comment question, source + caveat, CTA, hashtags.
+- CTA follows the share motive in meta/reels.json, not a rotation:
+  - body_tests -> `try_it`: "🧪 Try it today. Then send it to ..."
+  - pain_treatment_truths and body_connections -> `send_to_someone`: "📤 Send this to ..."
+  - strength_bones_longevity -> `save_for_later`: "💾 Save this. Then send it to ..."
+- No poll references (the API cannot add poll stickers).
 
-## Performance loop (weekly, Monday)
-1. Cadence: 1 reel per day at 00:30 Berlin (decided 2026-12-01). Review every Monday.
+## Content pillars (set 2026-12-02)
+| Pillar | In queue | Share motive |
+|---|---|---|
+| body_tests (self-tests, your numbers) | 14 | try it |
+| body_connections (surprising links: fascia, brain, sleep, metabolism) | 39 | remember / send |
+| pain_treatment_truths (shots, surgery, myths about pain) | 72 | send to someone |
+| strength_bones_longevity | 98 | save |
+
+The queue starts with 28 days of 7 reels per pillar in rotation (experiment E04). The 40/35/25 mix ChatGPT suggested is a hypothesis. The current stock cannot fill it (only 14 tests), so the next batch has to be weighted toward the winners of E04.
+Rule for every new idea: answer "Why would someone send this to another person?" If there is no concrete answer, rework the idea.
+
+## First three seconds
+Fact: the old reels show a static cover for 1.6 s and the same still scene until about 4.7 s. 49-80 % of viewers leave within 3 s (median hold 36 %, 15 legacy posts).
+- Frame 0 stays the cover (Lucca's rule 28.11.2026: thumbnail = first frame).
+- From frame 1 the picture moves: push-in to 110 % by 3.0 s, back to 100 % by 3.6 s (`tools/opener.sh`). Audio untouched, no sounds added.
+- The first second must work muted: the headline in the cover carries the hook.
+- Two separate gates before voicing a new reel:
+  - Hook score (7 criteria x 0-2, ship at 10/14): attention, curiosity, clarity, emotional relevance, audience relevance, credibility, retention.
+  - Visual stop score (5 x 0-2, ship at 7/10): readable in 0.5 s, interesting muted, movement or contrast in frame 1, personal relevance, opens a visual question.
+- New batches: the first 3 s are their own unit: surprise, then personal relevance, then the open question. Keep the key number at beat 3 or later and the caveat right after the payoff.
+
+## Experiments
+See experiments.json. Running from the first post after the Go: E01 (moving vs static opener, queue positions 1-28, balanced 4/3 per pillar) and E04 (pillars). One variable at a time. A rule changes only when the pattern repeats in 3+ comparable reels. No duplicate public posts for testing. Trial Reels are not available below 1,000 followers (Windsor error seen 2026-12-01).
+
+## Performance loop (Monday 10:13 Berlin, scheduled task)
 1. Export the last 14 days of per-reel metrics from Windsor to `analytics/ig_posts_YYYY-MM-DD.csv`.
-2. `python3 tools/analyze.py analytics/<file>.csv`
-3. Tag the top and bottom reel with series, story shape, voice and hook type. Write one rule.
-4. Only change a production rule after the same pattern shows in at least 3 reels.
+2. `python3 tools/analyze.py analytics/<file>.csv` gives 4 scores (internal diagnostic weights, not Instagram's): Retention 30 %, Distribution 25 %, Value 25 %, Conversion 20 %. Posts under 3 days old are excluded from comparisons.
+3. Fact: Instagram's API gives no per-reel follows or profile visits for reels. Conversion is tracked at account level (follower count per day; the per-day new-follower metric only unlocks at 100 followers).
+4. Update experiments.json, then report 8 lines max with one decision.
 
-Primary metric: 3-second hold (1 - skip rate). Secondary: saves + shares per reach. Reach follows from both.
+## Conversion and money (recommendation)
+- Positioning line: "Evidence-based strength, bones and longevity after 40."
+- Funnel: reel -> comment keyword -> ManyChat DM with the free Osteoathletic 5 Test Card -> email -> Lucca's paid product.
+- Keyword CTAs are prepared in platforms.json (`keyword_cta`) but stay OFF until the ManyChat flow is live. Otherwise people comment and get nothing.
+- Pin rule (Lucca): pin the most viral reel. Currently that is the fascia reel (1,404 reach).

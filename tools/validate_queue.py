@@ -15,14 +15,19 @@ def main():
     errs, warns = [], []
     if not isinstance(items, list) or not items:
         print('ERROR queue.items missing or empty'); return 1
-    posted = {}
     pp = os.path.join(ROOT, 'posted.json')
-    if os.path.exists(pp):
-        posted = {p['id']: p for p in json.load(open(pp)).get('posted', []) if p.get('id')}
+    log = json.load(open(pp)).get('posted', []) if os.path.exists(pp) else []
+    posted = {e['id']: e for e in log if e.get('id')}
+    plat = json.load(open(os.path.join(ROOT, 'platforms.json')))
+    enabled = [k for k, v in plat.items() if isinstance(v, dict) and v.get('enabled')]
     seen = {'id': {}, 'url': {}, 'first': {}}
     # use the git index so this also works in a sparse checkout
     tracked = set(subprocess.run(['git', '-C', ROOT, 'ls-files', 'v/'], capture_output=True, text=True).stdout.split())
-    posted_first = {p.get('first_line', '').lower() for p in (json.load(open(pp)).get('posted', []) if os.path.exists(pp) else [])}
+    posted_first = {e.get('first_line', '').lower() for e in log if e.get('platforms', {}).get('instagram', {}).get('status') in ('published', 'publishing')}
+    for e in log:
+        for k, v in e.get('platforms', {}).items():
+            if v.get('status') not in ('publishing', 'published', 'failed'): errs.append(f'posted {e.get("id")}: bad status {v.get("status")} on {k}')
+            if v.get('status') == 'publishing': warns.append(f'posted {e.get("id")}: {k} still publishing, verify live before any retry')
     for i, it in enumerate(items):
         tag = it.get('id', f'#{i}')
         for k in ('pos', 'id', 'url', 'caption'):
@@ -43,9 +48,16 @@ def main():
         if len(cap) > 2200: errs.append(f'{tag}: caption {len(cap)} chars (max 2200)')
         if f'v/{it["id"]}.mp4' not in tracked:
             errs.append(f'{tag}: v/{it["id"]}.mp4 not in repo')
-        if first.lower() in posted_first:
+        if first.lower() in posted_first and it['id'] not in posted:
             errs.append(f'{tag}: same caption line 1 already posted on Instagram')
-        if it['id'] in posted: errs.append(f'{tag}: already in posted.json, remove from queue')
+        for k in ('tiktok_caption', 'yt_title', 'yt_description'):
+            if k not in it: warns.append(f'{tag}: missing {k}')
+        if len(it.get('yt_title', '')) > 100: errs.append(f'{tag}: yt_title over 100 chars')
+        if re.search('[\u2013\u2014]', it.get('tiktok_caption', '') + it.get('yt_description', '')): errs.append(f'{tag}: long dash in platform text')
+        if it['id'] in posted:
+            st = posted[it['id']].get('platforms', {})
+            if enabled and all(st.get(k, {}).get('status') == 'published' for k in enabled):
+                errs.append(f'{tag}: published on all enabled platforms, remove from queue')
         for w in lint_hook(first): warns.append(f'{tag}: {w}')
     for e in errs: print('ERROR', e)
     for w in warns[:40]: print('WARN ', w)

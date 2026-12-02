@@ -1,0 +1,132 @@
+{
+ "note": "Experiment register. One variable at a time. A rule changes only when the pattern repeats in 3+ comparable reels. Update result/decision in the Monday review.",
+ "experiments": [
+  {
+   "id": "E01",
+   "hypothesis": "A moving opening (push-in 0-3.6 s, frame 0 = cover) holds more viewers past 3 s than the static cover opening.",
+   "variable": "opener",
+   "control": "static_cover",
+   "test": "moving_pushin",
+   "primary_kpi": "3-second hold (1 - skip_rate)",
+   "secondary_kpis": [
+    "avg watch time",
+    "reach"
+   ],
+   "sample_target": "14 vs 14 (queue pos 1-28, balanced 4/3 per pillar, assignment in meta/reels.json)",
+   "start": "first post after Go",
+   "end": "start + 28 days",
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "follow_up": "If moving wins by >= 5 points median hold: all future reels moving; test a stronger opener (kinetic text, before/after) next."
+  },
+  {
+   "id": "E02",
+   "hypothesis": "A personal, everyday opening line holds better than a science-curiosity line.",
+   "variable": "spoken line 1 + on-screen headline",
+   "control": "science curiosity",
+   "test": "personal everyday situation",
+   "primary_kpi": "3-second hold",
+   "secondary_kpis": [
+    "avg watch time"
+   ],
+   "sample_target": "10 vs 10 in the next production batch",
+   "start": "needs new voice source (batch 9)",
+   "end": null,
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "follow_up": null
+  },
+  {
+   "id": "E03",
+   "hypothesis": "25-30 s reels with the same finding and caveat get a higher watched share and more shares than 35-45 s.",
+   "variable": "duration",
+   "control": "35-45 s (current median 46 s)",
+   "test": "25-30 s, 6-7 phrases, caveat kept",
+   "primary_kpi": "watched share (avg watch / duration)",
+   "secondary_kpis": [
+    "shares per reach",
+    "saves per reach"
+   ],
+   "sample_target": "10 vs 10 (batch 9)",
+   "start": "needs new voice source",
+   "end": null,
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "follow_up": null
+  },
+  {
+   "id": "E04",
+   "hypothesis": "Body tests and body connections beat pain truths and strength/longevity on hold and shares.",
+   "variable": "pillar",
+   "control": "strength_bones_longevity",
+   "test": "body_tests, body_connections, pain_treatment_truths",
+   "primary_kpi": "saves+shares per reach",
+   "secondary_kpis": [
+    "3-second hold",
+    "reach"
+   ],
+   "sample_target": "7 per pillar (queue pos 1-28)",
+   "start": "first post after Go",
+   "end": "start + 28 days",
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "follow_up": "Shift next batch topic mix toward the winning pillar(s)."
+  },
+  {
+   "id": "E05",
+   "hypothesis": "A CTA matched to the share motive (try / send / save) beats a generic one.",
+   "variable": "CTA",
+   "control": "historic generic Send",
+   "test": "motive-matched CTA (meta share_motive)",
+   "primary_kpi": "saves+shares per reach",
+   "secondary_kpis": [],
+   "sample_target": "compare 28-day block vs the 15 legacy posts; then a no-CTA arm in batch 9",
+   "start": "first post after Go",
+   "end": null,
+   "result": null,
+   "confidence": "low (not randomized)",
+   "decision": null,
+   "follow_up": "Add a no-CTA arm."
+  },
+  {
+   "id": "E06",
+   "hypothesis": "Posting time changes reach at 24 h / 72 h.",
+   "variable": "posting time",
+   "control": "00:30 Berlin",
+   "test": "15:00 / 18:00 / 21:00 Berlin",
+   "primary_kpi": "reach at 72 h",
+   "secondary_kpis": [
+    "3-second hold"
+   ],
+   "sample_target": "7 per window over 4 weeks",
+   "start": "after E01/E04 end (do not change two variables at once)",
+   "end": null,
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "follow_up": "First check audience country split (needs 100+ followers for Instagram demographics)."
+  },
+  {
+   "id": "E07",
+   "hypothesis": "A new TTS voice is as natural and clear as Fraser.",
+   "variable": "voice provider",
+   "control": "Fraser (ElevenLabs via Higgsfield)",
+   "test": "ElevenLabs direct / Google / Azure / OpenAI",
+   "primary_kpi": "blind listening score by Lucca (8 criteria)",
+   "secondary_kpis": [
+    "cost per reel"
+   ],
+   "sample_target": "same 30-s script, 4 voices",
+   "start": "when Lucca picks providers to trial",
+   "end": null,
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "follow_up": null
+  }
+ ]
+}

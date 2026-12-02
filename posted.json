@@ -1,95 +1,170 @@
 {
- "note": "Every Instagram post, one entry per media_id. The poster appends here after each successful publish (id = OA id). validate_queue.py blocks re-posting an id or a caption line 1 listed here.",
+ "note": "Publishing log, one entry per OA id (legacy blue drafts have id null). Per platform: status = publishing | published | failed, plus the platform post id. A run writes status publishing and pushes BEFORE calling the platform API; a stuck publishing entry must be verified live before any retry. Never publish an id+platform that is publishing or published.",
  "posted": [
   {
    "id": null,
-   "media_id": "17919155877514488",
-   "posted_utc": "2026-11-22T18:43:20Z",
-   "first_line": "Strength, bones and joints after 40: what actually works, backed by studies."
+   "first_line": "Strength, bones and joints after 40: what actually works, backed by studies.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "17919155877514488",
+     "posted_utc": "2026-11-22T18:43:20Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "17917691664520036",
-   "posted_utc": "2026-11-23T10:37:20Z",
-   "first_line": "5 at-home tests for strength and mobility after 40: how old is your body, really?"
+   "first_line": "5 at-home tests for strength and mobility after 40: how old is your body, really?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "17917691664520036",
+     "posted_utc": "2026-11-23T10:37:20Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "17958827340278115",
-   "posted_utc": "2026-11-23T20:58:19Z",
-   "first_line": "5 at-home tests for strength and mobility after 40: how old is your body, really?"
+   "first_line": "5 at-home tests for strength and mobility after 40: how old is your body, really?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "17958827340278115",
+     "posted_utc": "2026-11-23T20:58:19Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18131812015871460",
-   "posted_utc": "2026-11-24T20:09:20Z",
-   "first_line": "Grip strength by age: what's normal at 50, 60, 70?"
+   "first_line": "Grip strength by age: what's normal at 50, 60, 70?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18131812015871460",
+     "posted_utc": "2026-11-24T20:09:20Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18136938050495584",
-   "posted_utc": "2026-11-26T12:13:01Z",
-   "first_line": "One-leg balance test after 50: can you stand on one leg for 10 seconds?"
+   "first_line": "One-leg balance test after 50: can you stand on one leg for 10 seconds?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18136938050495584",
+     "posted_utc": "2026-11-26T12:13:01Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18233196811336222",
-   "posted_utc": "2026-11-26T12:14:37Z",
-   "first_line": "One-leg balance test after 50: can you stand on one leg for 10 seconds?"
+   "first_line": "One-leg balance test after 50: can you stand on one leg for 10 seconds?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18233196811336222",
+     "posted_utc": "2026-11-26T12:14:37Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "17978872287177824",
-   "posted_utc": "2026-11-27T22:22:20Z",
-   "first_line": "Back line fascia: your right shoulder and left hip are physically connected."
+   "first_line": "Back line fascia: your right shoulder and left hip are physically connected.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "17978872287177824",
+     "posted_utc": "2026-11-27T22:22:20Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18183917080432868",
-   "posted_utc": "2026-11-28T15:19:11Z",
-   "first_line": "5 chair stand test: how fast can you stand up 5 times with your arms crossed?"
+   "first_line": "5 chair stand test: how fast can you stand up 5 times with your arms crossed?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18183917080432868",
+     "posted_utc": "2026-11-28T15:19:11Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18137604220665343",
-   "posted_utc": "2026-11-28T20:51:48Z",
-   "first_line": "Walking speed test: walk 13 feet at your normal pace and time it."
+   "first_line": "Walking speed test: walk 13 feet at your normal pace and time it.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18137604220665343",
+     "posted_utc": "2026-11-28T20:51:48Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18012986399779663",
-   "posted_utc": "2026-11-28T20:51:56Z",
-   "first_line": "Walking speed test: walk 13 feet at your normal pace and time it."
+   "first_line": "Walking speed test: walk 13 feet at your normal pace and time it.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18012986399779663",
+     "posted_utc": "2026-11-28T20:51:56Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "17954957937345864",
-   "posted_utc": "2026-11-29T11:54:30Z",
-   "first_line": "Hip flexor stretch for tight hips: what 10 weeks did in older adults."
+   "first_line": "Hip flexor stretch for tight hips: what 10 weeks did in older adults.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "17954957937345864",
+     "posted_utc": "2026-11-29T11:54:30Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18170876137490607",
-   "posted_utc": "2026-11-29T22:02:12Z",
-   "first_line": "Adrenal fatigue: is it real? A review of 58 studies found no proof."
+   "first_line": "Adrenal fatigue: is it real? A review of 58 studies found no proof.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18170876137490607",
+     "posted_utc": "2026-11-29T22:02:12Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18152088781602025",
-   "posted_utc": "2026-11-30T07:59:33Z",
-   "first_line": "Adrenal fatigue: is it real? A review of 58 studies found no proof."
+   "first_line": "Adrenal fatigue: is it real? A review of 58 studies found no proof.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18152088781602025",
+     "posted_utc": "2026-11-30T07:59:33Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "17920117719497061",
-   "posted_utc": "2026-11-30T23:43:39Z",
-   "first_line": "Floor sit-to-stand test: can you get off the floor without your hands?"
+   "first_line": "Floor sit-to-stand test: can you get off the floor without your hands?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "17920117719497061",
+     "posted_utc": "2026-11-30T23:43:39Z"
+    }
+   }
   },
   {
    "id": null,
-   "media_id": "18102466841449212",
-   "posted_utc": "2026-11-30T23:44:00Z",
-   "first_line": "Floor sit-to-stand test: can you get off the floor without your hands?"
+   "first_line": "Floor sit-to-stand test: can you get off the floor without your hands?",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18102466841449212",
+     "posted_utc": "2026-11-30T23:44:00Z"
+    }
+   }
   }
  ]
 }
