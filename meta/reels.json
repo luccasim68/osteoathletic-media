@@ -1,5 +1,5 @@
 {
- "note": "Per-reel production metadata. pillar/share_motive set 2026-12-02; opener = first-3-seconds variant (E01).",
+ "note": "Per-reel production metadata. pillar/share_motive set 2026-12-02; opener = first-3-seconds variant (E01). E01 rebalanced 2026-12-02 (swaps 512<->513, 631<->634) so hook type and voice are balanced across arms.",
  "reels": [
   {
    "id": "OA-512",
@@ -10,7 +10,7 @@
    "hook_type": "myth_question",
    "voice": "fraser",
    "duration_s": 44.1,
-   "opener": "moving_pushin",
+   "opener": "static_cover",
    "experiments": [
     "E01",
     "E04"
@@ -40,7 +40,7 @@
    "hook_type": "myth_question",
    "voice": "fraser",
    "duration_s": 44.3,
-   "opener": "moving_pushin",
+   "opener": "static_cover",
    "experiments": [
     "E01",
     "E04"
@@ -70,7 +70,7 @@
    "hook_type": "claim",
    "voice": "arthur",
    "duration_s": 44.4,
-   "opener": "static_cover",
+   "opener": "moving_pushin",
    "experiments": [
     "E01",
     "E04"
@@ -100,7 +100,7 @@
    "hook_type": "claim",
    "voice": "arthur",
    "duration_s": 53.6,
-   "opener": "static_cover",
+   "opener": "moving_pushin",
    "experiments": [
     "E01",
     "E04"
