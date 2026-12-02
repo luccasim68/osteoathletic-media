@@ -12,7 +12,7 @@
     "avg watch time",
     "reach"
    ],
-   "sample_target": "14 vs 14 (queue pos 1-28, balanced 4/3 per pillar, assignment in meta/reels.json)",
+   "sample_target": "14 vs 14 (queue pos 1-28, balanced 4/3 per pillar, assignment in meta/reels.json) Rebalanced 2026-12-02: arms now equal on voice (diff 0) and nearly on hook type (diff 1); pillars 4/3; same posting time. Story shape unknown for older reels (not balanceable).",
    "start": "first post after Go",
    "end": "start + 28 days",
    "result": null,
@@ -74,7 +74,7 @@
    "result": null,
    "confidence": null,
    "decision": null,
-   "follow_up": "Shift next batch topic mix toward the winning pillar(s)."
+   "follow_up": "No pillar is declared winner after 7 reels; a strategy change needs the pattern in 3+ comparable reels, a major change needs a second 28-day round."
   },
   {
    "id": "E05",

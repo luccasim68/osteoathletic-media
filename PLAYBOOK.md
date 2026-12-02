@@ -19,6 +19,11 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 | `tools/analyze.py` | 4 diagnostic scores per reel + medians by pillar, opener, voice, hook type |
 | `engine/` | Code backup of the render engine. No media, no secrets |
 
+## Go procedure (agreed 2026-12-02, after ChatGPT review)
+1. Pilot: after Lucca's Go, the daily task is fired ONCE manually: one reel (queue position 1) to Instagram, YouTube Shorts and TikTok, same reel on all three.
+2. Check: public on IG? Shown as a Short on YouTube? Public on TikTok? Caption/title/visibility right? posted.json status right for each platform? Push message right?
+3. Only if all three pass: switch the daily 00:30 schedule on. If one fails: fix only that platform's status, never reset the queue.
+
 ## Posting run (daily, 00:30 Berlin, only after Lucca's Go)
 Idempotent by design: a reel is never published twice on the same platform.
 1. `python3 tools/validate_queue.py` must exit 0. If not: stop, report, post nothing.
@@ -70,8 +75,19 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 3. Fact: Instagram's API gives no per-reel follows or profile visits for reels. Conversion is tracked at account level (follower count per day; the per-day new-follower metric only unlocks at 100 followers).
 4. Update experiments.json, then report 8 lines max with one decision.
 
+## Batch 9 plan (test mix, not a rule)
+- What If 30-day series 35 %, self-tests 35 %, surprising body connections 20 %, other shapes 10 %.
+- Rule 1: the first second works without the voice (muted viewer understands the hook).
+- Rule 2: every episode has its own visual idea, not the same animation with another number. Reason: YouTube's inauthentic-content policy targets mass-produced, template-driven videos; this is also a monetization risk.
+- Length test 25-30 s (E03). Note: TikTok Creator Rewards only pays for videos over 1 minute, so longer TikTok originals are a separate, later format.
+- Voice: blind test Fraser (ElevenLabs direct) vs 2 alternatives on the same 30-s script before any subscription (E07).
+
 ## Conversion and money (recommendation)
 - Positioning line: "Evidence-based strength, bones and longevity after 40."
 - Funnel: reel -> comment keyword -> ManyChat DM with the free Osteoathletic 5 Test Card -> email -> Lucca's paid product.
-- Keyword CTAs are prepared in platforms.json (`keyword_cta`) but stay OFF until the ManyChat flow is live. Otherwise people comment and get nothing.
+- Keyword CTAs are prepared in platforms.json (`keyword_cta`) but stay OFF until the ManyChat flow is live and tested end to end. Otherwise people comment and get nothing.
+- ManyChat: the first private reply to a comment does not create a lasting messaging opt-in; the flow needs a quick-reply button the viewer taps (that tap is the opt-in). Then deliver the PDF, then ask for the email.
+- Lead magnet now: the existing Osteoathletic 5 Test Card (fits the body_tests pillar and the keyword TEST). Later: a broader "After-40 Strength & Mobility Tracker" behind START.
+- Paid product only after a demand signal (repeated requests, tracker actually used, ~20 conversations or a small pre-order round). First idea: a 4-week starter kit, beta price $19-29, general fitness education, no individual medical advice.
+- Platform payouts are a late bonus, verified 2026-12-02: YouTube YPP ad revenue today needs 1,000 subs + 10M Shorts views in 90 days; from 1 Feb 2027 new channels need 8,000 watch hours or 20M Shorts views. TikTok Creator Rewards needs 10,000 followers + 100,000 views in 30 days, 18+, and only videos over 1 minute earn.
 - Pin rule (Lucca): pin the most viral reel. Currently that is the fascia reel (1,404 reach).
