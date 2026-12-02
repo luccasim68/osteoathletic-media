@@ -1,7 +1,7 @@
 name: validate-queue
 on:
   push:
-    paths: ['queue.json', 'posted.json', 'tools/**', 'v/**']
+    paths: ['queue.json', 'posted.json', 'platforms.json', 'meta/**', 'tools/**', 'v/**', '.github/**']
   pull_request:
   workflow_dispatch:
 jobs:
@@ -16,6 +16,9 @@ jobs:
             tools
             queue.json
             posted.json
+            platforms.json
+            meta
+            experiments.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
