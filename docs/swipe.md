@@ -19,3 +19,23 @@ What we take (principles, not the look):
 
 What we do NOT take: the mannequin character, dark style, invented day-by-day effects without data. Every number stays sourced.
 Share motive: send_to_someone ("you need this") + try_it.
+
+## @viashaan - "10 Claude animation styles that went viral" (seen 2026-12-03)
+Numbers at capture: 2,109 likes, 1,328 comments, 86 reposts, 3,718 shares. Comments = 63 % of likes, shares > likes.
+
+What makes it work:
+- Numbered list 01-10 on the left; the current item lights up, the rest stay dim. The viewer sees how far the list goes and stays for the end (built-in open loop).
+- One fixed frame in the middle, new animation every ~2 s.
+- Keyword CTA in the caption: "Comment ANIMATE and I'll send you every..." - this is why comments are so high. Validates our keyword_cta (TEST) plan.
+- High shares: a "toolbox" that people save and send to each other.
+
+Animation styles we can render in code at 0 credits, with an Osteoathletic use for each:
+- Iceberg dive: "where it hurts" above the water, real cause below (pain_treatment_truths).
+- 3D map route: draw a fascia line or nerve path as a route across the body (our best reel was the fascia line).
+- Hologram / 3D teardown: x-ray style joint or bone, layer by layer (strength_bones_longevity).
+- Globe arcs: where a study was done ("1,702 adults, Brazil") - makes the source visual.
+- Ink doodle: quick hand-drawn test demos (body_tests).
+
+What we take: numbered-list sidebar as a new scene type ("listrail") for list reels like "5 tests", "5 myths"; iceberg and route scenes; keyword CTA once ManyChat is live.
+What we do NOT take: their brown/serif look, the "Claude" topic, fake engagement bait. Every number stays sourced.
+Share motive: save + send_to_someone.
