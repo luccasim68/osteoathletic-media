@@ -21,7 +21,14 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 
 ## Go procedure (agreed 2026-12-02, after ChatGPT review)
 1. Pilot: after Lucca's Go, the daily task is fired ONCE manually: one reel (queue position 1) to Instagram, YouTube Shorts and TikTok, same reel on all three.
-2. Check: public on IG? Shown as a Short on YouTube? Public on TikTok? Caption/title/visibility right? posted.json status right for each platform? Push message right?
+2. Acceptance (a system test, not a reach test), all must pass:
+   - public and on the right account on each platform;
+   - YouTube shows it as a Short;
+   - video, caption, title and visibility correct;
+   - post id and status stored in posted.json per platform;
+   - a failure on one platform did not touch the others' status;
+   - push messages match the real live state;
+   - queue.json changed only after all enabled platforms were published.
 3. Only if all three pass: switch the daily 00:30 schedule on. If one fails: fix only that platform's status, never reset the queue.
 
 ## Posting run (daily, 00:30 Berlin, only after Lucca's Go)
@@ -66,14 +73,18 @@ Fact: the old reels show a static cover for 1.6 s and the same still scene until
   - Visual stop score (5 x 0-2, ship at 7/10): readable in 0.5 s, interesting muted, movement or contrast in frame 1, personal relevance, opens a visual question.
 - New batches: the first 3 s are their own unit: surprise, then personal relevance, then the open question. Keep the key number at beat 3 or later and the caveat right after the payoff.
 
+## The queue is a learning window, not a fixed plan
+223 reels last about 7 months at one a day only if they keep fitting. After 30-50 posts, reorder, rework or drop reels when the data says a format or pillar does not work. Nothing in the queue is sacred.
+
 ## Experiments
 See experiments.json. Running from the first post after the Go: E01 (moving vs static opener, queue positions 1-28, balanced 4/3 per pillar) and E04 (pillars). One variable at a time. A rule changes only when the pattern repeats in 3+ comparable reels. No duplicate public posts for testing. Trial Reels are not available below 1,000 followers (Windsor error seen 2026-12-01).
 
 ## Performance loop (Monday 10:13 Berlin, scheduled task)
 1. Export the last 14 days of per-reel metrics from Windsor to `analytics/ig_posts_YYYY-MM-DD.csv`.
 2. `python3 tools/analyze.py analytics/<file>.csv` gives 4 scores (internal diagnostic weights, not Instagram's): Retention 30 %, Distribution 25 %, Value 25 %, Conversion 20 %. Posts under 3 days old are excluded from comparisons.
-3. Fact: Instagram's API gives no per-reel follows or profile visits for reels. Conversion is tracked at account level (follower count per day; the per-day new-follower metric only unlocks at 100 followers).
-4. Update experiments.json, then report 8 lines max with one decision.
+3. Every comparison reports n per group and the median with and without the single best reel (outlier check). Platforms are read separately: a strong Instagram reel is not automatically a strong Short or TikTok.
+4. Conversion is measured as a funnel, not as follows per post: social reach -> profile visits -> link clicks / website visits -> 5-Test Card signups -> confirmed (double opt-in) -> product interest. Fact: Instagram's API gives no per-reel follows or profile visits for reels. Conversion is tracked at account level (follower count per day; the per-day new-follower metric only unlocks at 100 followers).
+5. Update experiments.json, then report 8 lines max with one decision.
 
 ## Batch 9 plan (test mix, not a rule)
 - What If 30-day series 35 %, self-tests 35 %, surprising body connections 20 %, other shapes 10 %.
@@ -86,8 +97,9 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Positioning line: "Evidence-based strength, bones and longevity after 40."
 - Funnel: reel -> comment keyword -> ManyChat DM with the free Osteoathletic 5 Test Card -> email -> Lucca's paid product.
 - Keyword CTAs are prepared in platforms.json (`keyword_cta`) but stay OFF until the ManyChat flow is live and tested end to end. Otherwise people comment and get nothing.
+- The download is never hidden behind an email: on Instagram the reel promises the card, so the DM delivers the card. The email newsletter is a separate, optional invitation.
 - ManyChat: the first private reply to a comment does not create a lasting messaging opt-in; the flow needs a quick-reply button the viewer taps (that tap is the opt-in). Then deliver the PDF, then ask for the email.
 - Lead magnet now: the existing Osteoathletic 5 Test Card (fits the body_tests pillar and the keyword TEST). Later: a broader "After-40 Strength & Mobility Tracker" behind START.
 - Paid product only after a demand signal (repeated requests, tracker actually used, ~20 conversations or a small pre-order round). First idea: a 4-week starter kit, beta price $19-29, general fitness education, no individual medical advice.
-- Platform payouts are a late bonus, verified 2026-12-02: YouTube YPP ad revenue today needs 1,000 subs + 10M Shorts views in 90 days; from 1 Feb 2027 new channels need 8,000 watch hours or 20M Shorts views. TikTok Creator Rewards needs 10,000 followers + 100,000 views in 30 days, 18+, and only videos over 1 minute earn.
+- Platform payouts are a late bonus (thresholds valid as checked on 2026-12-02; re-check before any monetization decision): YouTube YPP ad revenue today needs 1,000 subs + 10M Shorts views in 90 days; from 1 Feb 2027 new channels need 8,000 watch hours or 20M Shorts views. TikTok Creator Rewards needs 10,000 followers + 100,000 views in 30 days, 18+, and only videos over 1 minute earn.
 - Pin rule (Lucca): pin the most viral reel. Currently that is the fascia reel (1,404 reach).

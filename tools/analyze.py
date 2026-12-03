@@ -53,7 +53,9 @@ def main(path, min_age=3):
         print(f'\nby {g} (median, n):')
         for k, v in sorted(groups.items(), key=lambda kv: -st.median(x['score'] for x in kv[1])):
             flag = '' if len(v) >= 3 else '  <- n<3, no conclusion'
-            print(f'  {k:26} n={len(v):2}  score {st.median(x["score"] for x in v):4.0f}  hold {st.median(x["hold"] for x in v):4.0%}  reach {st.median(x["reach"] for x in v):5.0f}  saves+shares/reach {100*st.median(x["svr"]+x["shr"] for x in v):4.1f}%{flag}')
+            rest = sorted(v, key=lambda x: -x['reach'])[1:] or v
+            print(f'  {k:26} n={len(v):2}  median reach without top reel {st.median(x["reach"] for x in rest):5.0f} |', end='')
+            print(f'  score {st.median(x["score"] for x in v):4.0f}  hold {st.median(x["hold"] for x in v):4.0%}  reach {st.median(x["reach"] for x in v):5.0f}  saves+shares/reach {100*st.median(x["svr"]+x["shr"] for x in v):4.1f}%{flag}')
 if __name__ == '__main__':
     a = sys.argv[1:]; ma = 3
     if '--min-age-days' in a: i = a.index('--min-age-days'); ma = float(a[i+1]); del a[i:i+2]

@@ -1,5 +1,5 @@
 {
- "note": "Experiment register. One variable at a time. A rule changes only when the pattern repeats in 3+ comparable reels. Update result/decision in the Monday review.",
+ "note": "Experiment register. One variable at a time. A rule changes only when the pattern repeats in 3+ comparable reels. Update result/decision in the Monday review. Rule (2026-12-03): no two experiments change the same reels at the same time; each new experiment changes one variable against matched controls.",
  "experiments": [
   {
    "id": "E01",
@@ -23,14 +23,14 @@
   {
    "id": "E02",
    "hypothesis": "A personal, everyday opening line holds better than a science-curiosity line.",
-   "variable": "spoken line 1 + on-screen headline",
+   "variable": "spoken line 1 + on-screen headline (only the opening line; same finding, same length, same opener, same CTA)",
    "control": "science curiosity",
    "test": "personal everyday situation",
    "primary_kpi": "3-second hold",
    "secondary_kpis": [
     "avg watch time"
    ],
-   "sample_target": "10 vs 10 in the next production batch",
+   "sample_target": "10 matched pairs in batch 9: same topic and study, one personal and one scientific opening line",
    "start": "needs new voice source (batch 9)",
    "end": null,
    "result": null,
@@ -49,7 +49,7 @@
     "shares per reach",
     "saves per reach"
    ],
-   "sample_target": "10 vs 10 (batch 9)",
+   "sample_target": "10 matched pairs in batch 9: same topic, hook type and CTA, one 25-30 s cut and one standard cut. Never compare the first 14 short reels with the next 14 long ones.",
    "start": "needs new voice source",
    "end": null,
    "result": null,
@@ -114,9 +114,9 @@
    "id": "E07",
    "hypothesis": "A new TTS voice is as natural and clear as Fraser.",
    "variable": "voice provider",
-   "control": "Fraser (ElevenLabs via Higgsfield)",
+   "control": "Fraser (control voice)",
    "test": "ElevenLabs direct / Google / Azure / OpenAI",
-   "primary_kpi": "blind listening score by Lucca (8 criteria)",
+   "primary_kpi": "blind score by Lucca on 6 criteria: intelligibility at 1x speed, pronunciation of scientific terms, naturalness, trust/credibility, consistency across several clips, production time and cost per reel",
    "secondary_kpis": [
     "cost per reel"
    ],
