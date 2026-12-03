@@ -98,6 +98,7 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Positioning line: "Evidence-based strength, bones and longevity after 40."
 - Funnel: reel -> comment keyword -> ManyChat DM with the free Osteoathletic 5 Test Card -> email -> Lucca's paid product.
 - Keyword CTAs are prepared in platforms.json (`keyword_cta`) but stay OFF until the ManyChat flow is live and tested end to end. Otherwise people comment and get nothing.
+- ManyChat TEST is live and tested (2026-12-03). Keyword CTAs only in reels built for them and outside running experiments; Instagram only (TikTok and YouTube have no keyword automation). OA-724 is posted manually on Instagram after the pilot and pinned.
 - The download is never hidden behind an email: on Instagram the reel promises the card, so the DM delivers the card. The email newsletter is a separate, optional invitation.
 - ManyChat: the first private reply to a comment does not create a lasting messaging opt-in; the flow needs a quick-reply button the viewer taps (that tap is the opt-in). Then deliver the PDF, then ask for the email.
 - Lead magnet now: the existing Osteoathletic 5 Test Card (fits the body_tests pillar and the keyword TEST). Later: a broader "After-40 Strength & Mobility Tracker" behind START.

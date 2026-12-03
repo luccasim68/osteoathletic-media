@@ -32,6 +32,7 @@
    "body_tests"
   ],
   "line": "💬 Comment TEST and we will send you the free Osteoathletic 5 Test Card.",
-  "note": "Turn on only after the ManyChat flow for TEST is live. The daily run then puts this line before the hashtags for the listed pillars."
+  "note": "ManyChat flow TEST live and tested end to end on 2026-12-03 (comment -> public reply -> DM with button -> PDF https://osteoathletic.netlify.app/5-test-card.pdf). Stays OFF for the daily run on purpose: every body_tests reel in the queue is in an experiment (E01/E04 pos 1-28, E09 pos 29-56, E08), and an extra ask would confound them. Keyword CTA is used only in reels built for it (OA-724, posted manually on Instagram) and works on Instagram only, never in TikTok/YouTube captions.",
+  "manychat_live": "2026-12-03"
  }
 }
