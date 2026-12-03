@@ -127,6 +127,47 @@
    "confidence": null,
    "decision": null,
    "follow_up": null
+  },
+  {
+   "id": "E08",
+   "hypothesis": "A 0-2 s opener with real footage of the movement the reel is about holds more viewers past 3 s than the illustrated opener.",
+   "variable": "opener 0-2 s (real faceless footage of the exact movement, e.g. foot in one-leg stand, hands in chair rise), then the usual illustration",
+   "control": "illustrated opener",
+   "test": "real-footage opener",
+   "primary_kpi": "3-second hold",
+   "secondary_kpis": [
+    "avg watch time",
+    "shares per reach",
+    "saves per reach"
+   ],
+   "sample_target": "7 vs 7, same topic family (body_tests / movement), similar length and hook score, same CTA type, no ManyChat keyword until the flow is tested",
+   "start": "after Lucca films the shot list (docs/E08_shotlist.md)",
+   "end": null,
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "note": "Proposed by ChatGPT review 2026-12-03. Footage must show the movement of the reel, not generic B-roll. Reels outside queue pos 1-56 so E01/E04/E09 stay clean."
+  },
+  {
+   "id": "E09",
+   "hypothesis": "A caption with one clear CTA gets more of the intended action than a caption with a comment question plus a CTA.",
+   "variable": "caption asks (only the comment-question line is removed; hook, length, content and CTA line unchanged)",
+   "control": "two_asks (question + CTA, question secondary)",
+   "test": "one_ask (CTA line only)",
+   "primary_kpi": "intended action of the CTA line per reach (shares for Send, saves for Save)",
+   "secondary_kpis": [
+    "comments per reach",
+    "3-second hold",
+    "avg watch time",
+    "profile visits per reach"
+   ],
+   "sample_target": "14 vs 14 (queue pos 29-56, alternating within pillar, 7/7 in each half; assignment in meta/reels.json cta_variant)",
+   "start": "queue pos 29 (after the E01/E04 window)",
+   "end": null,
+   "result": null,
+   "confidence": null,
+   "decision": null,
+   "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading."
   }
  ]
 }

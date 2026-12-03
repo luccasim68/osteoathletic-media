@@ -431,7 +431,10 @@
    "voice": "arthur",
    "duration_s": 46.3,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-519",
@@ -443,7 +446,10 @@
    "voice": "fraser",
    "duration_s": 41.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-504",
@@ -455,7 +461,10 @@
    "voice": "unknown",
    "duration_s": 56.0,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-530",
@@ -467,7 +476,10 @@
    "voice": "fraser",
    "duration_s": 39.3,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-525",
@@ -479,7 +491,10 @@
    "voice": "fraser",
    "duration_s": 37.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-537",
@@ -491,7 +506,10 @@
    "voice": "arthur",
    "duration_s": 50.6,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-507",
@@ -503,7 +521,10 @@
    "voice": "fraser",
    "duration_s": 45.8,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-549",
@@ -515,7 +536,10 @@
    "voice": "fraser",
    "duration_s": 41.5,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-529",
@@ -527,7 +551,10 @@
    "voice": "arthur",
    "duration_s": 44.5,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-564",
@@ -539,7 +566,10 @@
    "voice": "fraser",
    "duration_s": 44.8,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-539",
@@ -551,7 +581,10 @@
    "voice": "fraser",
    "duration_s": 45.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-551",
@@ -563,7 +596,10 @@
    "voice": "fraser",
    "duration_s": 39.8,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-569",
@@ -575,7 +611,10 @@
    "voice": "fraser",
    "duration_s": 51.6,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-571",
@@ -587,7 +626,10 @@
    "voice": "arthur",
    "duration_s": 51.7,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-536",
@@ -599,7 +641,10 @@
    "voice": "fraser",
    "duration_s": 35.8,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-543",
@@ -611,7 +656,10 @@
    "voice": "fraser",
    "duration_s": 43.4,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-570",
@@ -623,7 +671,10 @@
    "voice": "fraser",
    "duration_s": 47.5,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-627",
@@ -635,7 +686,10 @@
    "voice": "fraser",
    "duration_s": 42.1,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-527",
@@ -647,7 +701,10 @@
    "voice": "fraser",
    "duration_s": 33.9,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-533",
@@ -659,7 +716,10 @@
    "voice": "arthur",
    "duration_s": 46.5,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-600",
@@ -671,7 +731,10 @@
    "voice": "fraser",
    "duration_s": 44.4,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-601",
@@ -683,7 +746,10 @@
    "voice": "fraser",
    "duration_s": 43.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-540",
@@ -695,7 +761,10 @@
    "voice": "fraser",
    "duration_s": 43.9,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-559",
@@ -707,7 +776,10 @@
    "voice": "arthur",
    "duration_s": 52.8,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-523",
@@ -719,7 +791,10 @@
    "voice": "fraser",
    "duration_s": 38.7,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-650",
@@ -731,7 +806,10 @@
    "voice": "arthur",
    "duration_s": 55.5,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-547",
@@ -743,7 +821,10 @@
    "voice": "fraser",
    "duration_s": 44.6,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "two_asks"
   },
   {
    "id": "OA-581",
@@ -755,7 +836,10 @@
    "voice": "arthur",
    "duration_s": 54.1,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E09"
+   ],
+   "cta_variant": "one_ask"
   },
   {
    "id": "OA-633",
@@ -767,7 +851,12 @@
    "voice": "fraser",
    "duration_s": 50.7,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-633/OA-582",
+   "e08_shot": "one-leg stand, bare foot on wooden floor, side view, ankle wobble visible"
   },
   {
    "id": "OA-598",
@@ -839,7 +928,11 @@
    "voice": "fraser",
    "duration_s": 51.1,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-633/OA-582"
   },
   {
    "id": "OA-534",
@@ -911,7 +1004,11 @@
    "voice": "arthur",
    "duration_s": 52.0,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-611/OA-593"
   },
   {
    "id": "OA-574",
@@ -959,7 +1056,12 @@
    "voice": "fraser",
    "duration_s": 48.9,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-542/OA-723",
+   "e08_shot": "small vertical jumps in place, feet and shins, 3 jumps"
   },
   {
    "id": "OA-558",
@@ -983,7 +1085,12 @@
    "voice": "fraser",
    "duration_s": 43.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-611/OA-593",
+   "e08_shot": "feet walking fast then slow on a pavement, low side shot"
   },
   {
    "id": "OA-566",
@@ -1175,7 +1282,11 @@
    "voice": "arthur",
    "duration_s": 48.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-554/OA-577"
   },
   {
    "id": "OA-557",
@@ -1283,7 +1394,12 @@
    "voice": "arthur",
    "duration_s": 48.0,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-538/OA-615",
+   "e08_shot": "standing quad/hamstring stretch, side view neck down"
   },
   {
    "id": "OA-591",
@@ -1391,7 +1507,12 @@
    "voice": "fraser",
    "duration_s": 44.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-579/OA-590",
+   "e08_shot": "feet climbing stairs fast, 3 steps, side view"
   },
   {
    "id": "OA-587",
@@ -1595,7 +1716,12 @@
    "voice": "arthur",
    "duration_s": 52.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-554/OA-577",
+   "e08_shot": "deadlift with kettlebell, side view, neck down, lift and lower once"
   },
   {
    "id": "OA-589",
@@ -1943,7 +2069,11 @@
    "voice": "fraser",
    "duration_s": 39.4,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-579/OA-590"
   },
   {
    "id": "OA-615",
@@ -1955,7 +2085,11 @@
    "voice": "fraser",
    "duration_s": 39.1,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-538/OA-615"
   },
   {
    "id": "OA-597",
@@ -2123,7 +2257,11 @@
    "voice": "fraser",
    "duration_s": 44.8,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-542/OA-723"
   },
   {
    "id": "OA-630",
@@ -2291,7 +2429,11 @@
    "voice": "arthur",
    "duration_s": 55.2,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "illustrated",
+   "e08_pair": "OA-701/OA-655"
   },
   {
    "id": "OA-668",
@@ -2747,7 +2889,12 @@
    "voice": "fraser",
    "duration_s": 50.3,
    "opener": "moving_pushin",
-   "experiments": []
+   "experiments": [
+    "E08"
+   ],
+   "e08_arm": "footage",
+   "e08_pair": "OA-701/OA-655",
+   "e08_shot": "chair sit-to-stand, arms crossed, side view from hip down"
   },
   {
    "id": "OA-710",

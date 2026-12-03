@@ -19,7 +19,8 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 | `tools/analyze.py` | 4 diagnostic scores per reel + medians by pillar, opener, voice, hook type |
 | `engine/` | Code backup of the render engine. No media, no secrets |
 
-## Go procedure (agreed 2026-12-02, after ChatGPT review)
+## Go procedure (agreed 2026-12-02, after ChatGPT review; launch order updated 2026-12-03)
+0. Before the pilot, in this order: (a) profile link + bio set (Netlify URL until osteoathletic.co is live, pointing straight to /5-test-card, PDF reachable without email); (b) ManyChat "TEST" tested end to end with a real comment: public reply + DM 1 actually delivers the PDF link; (c) domain + email live, then bio link, canonical, sitemap and PDF path checked once. Reels with "Comment TEST" (OA-724) only after (b) passes.
 1. Pilot: after Lucca's Go, the daily task is fired ONCE manually: one reel (queue position 1) to Instagram, YouTube Shorts and TikTok, same reel on all three.
 2. Acceptance (a system test, not a reach test), all must pass:
    - public and on the right account on each platform;
