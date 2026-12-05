@@ -29,8 +29,21 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
    - post id and status stored in posted.json per platform;
    - a failure on one platform did not touch the others' status;
    - push messages match the real live state;
-   - queue.json changed only after all enabled platforms were published.
-3. Only if all three pass: switch the daily 00:30 schedule on. If one fails: fix only that platform's status, never reset the queue.
+   - queue.json changed only after all enabled platforms were published;
+   - per platform (added 2026-12-05): cover and format right; TikTok shows the AI-generated label and is PUBLIC (vidIQ's TikTok client must be allowed to post public, otherwise TikTok forces private); YouTube has no Content ID claim and the sound plays; Instagram comments and the TEST DM work under the post.
+3. Only if all three pass: switch the daily 00:30 schedule on for a controlled first phase of 7 days. If one fails: fix only that platform's status, never reset the queue.
+4. Days 1-14: manual content spot check of every posted reel (source and number match the reel; relative risk not shown as a personal prediction; screening threshold and study reference not mixed; CTA and DM work; the viewer knows what to do with it). After day 7: read the real data before any further experiment roll-out or format change.
+
+### Technical go-check (status 2026-12-05)
+- Final status verified after every upload, not just the API answer: yes (step 4c/4d of the run, posted.json per platform).
+- Duplicate guard across restarts and failed runs: yes (status "publishing" is committed before the API call; recovery checks live state first).
+- Errors (token expired, rate limit, platform error): no blind retry; wait 10 min, verify live, retry once, then "failed".
+- Schedule: CRON_TZ=Europe/Berlin 30 0 * * *, so daylight saving time is handled by the scheduler.
+- Stop switch: Lucca says "stop" (or disables the scheduled task in the app); queue.json and posted.json are untouched by stopping.
+- Secrets: none in the repo; platforms are reached through the Windsor and vidIQ connectors only.
+
+### Queue is a reserve, not a 223-day commitment
+The 223 reels are a production buffer. After the first 7 and 28 days the data decides what keeps running, gets reordered or gets dropped.
 
 ## Posting run (daily, 00:30 Berlin, only after Lucca's Go)
 Idempotent by design: a reel is never published twice on the same platform.

@@ -12,8 +12,9 @@
   "privacyLevel": "PUBLIC_TO_EVERYONE",
   "allowComment": true,
   "musicUsageConfirmed": true,
-  "isAiGenerated": false,
-  "note": "Connected 2026-12-02 (canPublish true). privacyLevel/allowComment/musicUsageConfirmed are the creator's choice: set only from Lucca's explicit answer. Windsor TikTok stays unused (private-only, unverified URL domains). Import test 2026-12-02: vidiq_video_upload from the Pages URL works (status ready, 0 credits). Creator settings confirmed by Lucca 2026-12-02 16:11: public, comments on, TikTok Music Usage Confirmation accepted."
+  "isAiGenerated": true,
+  "note": "Connected 2026-12-02 (canPublish true). privacyLevel/allowComment/musicUsageConfirmed are the creator's choice: set only from Lucca's explicit answer. Windsor TikTok stays unused (private-only, unverified URL domains). Import test 2026-12-02: vidiq_video_upload from the Pages URL works (status ready, 0 credits). Creator settings confirmed by Lucca 2026-12-02 16:11: public, comments on, TikTok Music Usage Confirmation accepted.",
+  "isAiGenerated_note": "Set true on 2026-12-05 (ChatGPT pre-launch review): reels use a synthetic narrator voice as a core element and TikTok's API field is_aigc covers AI-generated content broadly; the label does not reduce distribution by itself. Correct disclosure over reach."
  },
  "youtube": {
   "enabled": false,
