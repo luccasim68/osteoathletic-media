@@ -39,3 +39,15 @@ Animation styles we can render in code at 0 credits, with an Osteoathletic use f
 What we take: numbered-list sidebar as a new scene type ("listrail") for list reels like "5 tests", "5 myths"; iceberg and route scenes; keyword CTA once ManyChat is live.
 What we do NOT take: their brown/serif look, the "Claude" topic, fake engagement bait. Every number stays sourced.
 Share motive: save + send_to_someone.
+
+## @mennohenselmans - "Why your metabolism slows when dieting" (seen 2026-12-05)
+Numbers at capture: 683 likes, 3 comments, 23 reposts, 147 sends (sends = 22 % of likes).
+Format "one chart explains it": one line chart draws itself week by week (diet phase, then off-diet), a stacked bar breaks the drop into parts (less food, less body mass, muscle loss, adaptive thermogenesis), two short text blocks under the chart give the verdict ("It's an adaptation, not damage."). Dark navy, one accent red, small source line. No face, no voice needed.
+Why it works: the chart is the story (open loop: where does the line go?), the verdict corrects a myth, and the screenshot of the final chart is sendable on its own.
+Our version: "One Chart" series, built 100 % in code (no image credits, no voice: text + music only). One study, one chart, one verdict line. Fits our existing chart scenes.
+
+## @gaingoat - "Training to failure" (seen 2026-12-05)
+Numbers at capture: 2,151 likes, 26 comments, 42 reposts, 778 sends (sends = 36 % of likes).
+Format: 3D x-ray anatomy figure with the working muscle glowing red, kinetic caption of 1-3 words at the top (gold keyword), a rep-counter bar row that lights up rep by rep, fibre close-ups, then the study result as a split comparison ("Both legs grew +0.11 cm" for failure vs 1-2 reps short, 8 weeks).
+Why it works: the rep bar makes an abstract variable visible, the result is shown as two equal bars (the surprise is that they are equal), and "the research says NO" is the hook.
+Our version: rep-bar scene + split-result scene in the engine; anatomy stays our illustration style (no copied 3D look, no gold-on-black clone).
