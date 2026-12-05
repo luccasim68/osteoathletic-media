@@ -168,6 +168,14 @@
    "confidence": null,
    "decision": null,
    "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading."
+  },
+  {
+   "id": "E10",
+   "hypothesis": "A quiet drone bed under the voice raises hold and watch time.",
+   "variable": "sound bed",
+   "status": "not run",
+   "decision": "Lucca decided 2026-12-06 to put the bed under all 223 queue reels instead of a 14/14 test. Bed is now the baseline; effect can only be read against the pre-launch legacy posts (weak comparison) or by a later test that removes it from some reels.",
+   "note": "Bed: own synthesised drone (A2/E3/A3/E4, slow beating, lowpass 1.8 kHz), -10.8 dB under the voice, final loudnorm -14 LUFS, tag comment=oa_bed_v1. Script tools: addbed.sh / bed.sh (also in outputs/onechart)."
   }
  ]
 }

@@ -42,6 +42,9 @@ Living rules for the reel pipeline. Facts, hypotheses and recommendations are la
 - Stop switch: Lucca says "stop" (or disables the scheduled task in the app); queue.json and posted.json are untouched by stopping.
 - Secrets: none in the repo; platforms are reached through the Windsor and vidIQ connectors only.
 
+### Sound (2026-12-06)
+Every reel carries the osteoathletic drone bed (own synthesised sound, no licence, no Content ID risk), -10.8 dB under the voice, final -14 LUFS, file tag oa_bed_v1. New reels and One Chart reels get the same bed. No health claims about the sound itself.
+
 ### Queue is a reserve, not a 223-day commitment
 The 223 reels are a production buffer. After the first 7 and 28 days the data decides what keeps running, gets reordered or gets dropped.
 
