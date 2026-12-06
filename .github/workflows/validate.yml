@@ -24,6 +24,9 @@ jobs:
         with: { python-version: '3.12' }
       - name: Validate queue (schema, dupes, hashtags, dashes, files, already posted)
         run: python3 tools/validate_queue.py
+      - name: Preflight quality gate (report only, never blocks)
+        continue-on-error: true
+        run: python3 tools/preflight.py
       - name: Check the next 3 video URLs are live on Pages
         run: |
           python3 - <<'PY'
