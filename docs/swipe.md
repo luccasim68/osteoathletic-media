@@ -51,3 +51,8 @@ Numbers at capture: 2,151 likes, 26 comments, 42 reposts, 778 sends (sends = 36 
 Format: 3D x-ray anatomy figure with the working muscle glowing red, kinetic caption of 1-3 words at the top (gold keyword), a rep-counter bar row that lights up rep by rep, fibre close-ups, then the study result as a split comparison ("Both legs grew +0.11 cm" for failure vs 1-2 reps short, 8 weeks).
 Why it works: the rep bar makes an abstract variable visible, the result is shown as two equal bars (the surprise is that they are equal), and "the research says NO" is the hook.
 Our version: rep-bar scene + split-result scene in the engine; anatomy stays our illustration style (no copied 3D look, no gold-on-black clone).
+
+## @gymsplaining - "8 reps or 15: which one actually builds more muscle" (full reel, seen 2026-12-06)
+71.3K likes, 144 comments, 1,376 reposts, 20.9K sends. About 95 s, voiced, dark minimal, chapter structure:
+versus hook (8 vs 15 + dumbbells) -> mechanism chart (fibre recruitment curves, "same top fibers?") -> study card (author badge) -> people grid for n -> calendar grid for duration -> outcome bars per muscle with "=" verdict ("statistically, no difference") -> twist (strength differed: squat +19.6 % vs +8.8 %) -> "Not the whole story" card listing 1 study / 9 per group / 8 weeks / 30-rep sets -> back to the hook with a practical rule -> brand card "one study at a time".
+Taken into the One Chart template (OC-001 v3): study card, people grid, limitations card. Still open: mechanism chart and twist slot (needs a study with a second outcome).
