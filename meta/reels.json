@@ -856,7 +856,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-633/OA-582",
-   "e08_shot": "one-leg stand, bare foot on wooden floor, side view, ankle wobble visible"
+   "e08_shot": "one-leg stand, bare foot on wooden floor, side view, ankle wobble visible",
+   "e08_order": 2,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-598",
@@ -932,7 +934,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-633/OA-582"
+   "e08_pair": "OA-633/OA-582",
+   "e08_order": 1
   },
   {
    "id": "OA-534",
@@ -1008,7 +1011,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-611/OA-593"
+   "e08_pair": "OA-611/OA-593",
+   "e08_order": 4
   },
   {
    "id": "OA-574",
@@ -1061,7 +1065,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-542/OA-723",
-   "e08_shot": "small vertical jumps in place, feet and shins, 3 jumps"
+   "e08_shot": "small vertical jumps in place, feet and shins, 3 jumps",
+   "e08_order": 14,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-558",
@@ -1090,7 +1096,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-611/OA-593",
-   "e08_shot": "feet walking fast then slow on a pavement, low side shot"
+   "e08_shot": "feet walking fast then slow on a pavement, low side shot",
+   "e08_order": 3,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-566",
@@ -1286,7 +1294,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-554/OA-577"
+   "e08_pair": "OA-554/OA-577",
+   "e08_order": 9
   },
   {
    "id": "OA-557",
@@ -1399,7 +1408,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-538/OA-615",
-   "e08_shot": "standing quad/hamstring stretch, side view neck down"
+   "e08_shot": "standing quad/hamstring stretch, side view neck down",
+   "e08_order": 11,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-591",
@@ -1512,7 +1523,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-579/OA-590",
-   "e08_shot": "feet climbing stairs fast, 3 steps, side view"
+   "e08_shot": "feet climbing stairs fast, 3 steps, side view",
+   "e08_order": 6,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-587",
@@ -1721,7 +1734,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-554/OA-577",
-   "e08_shot": "deadlift with kettlebell, side view, neck down, lift and lower once"
+   "e08_shot": "deadlift with kettlebell, side view, neck down, lift and lower once",
+   "e08_order": 10,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-589",
@@ -2073,7 +2088,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-579/OA-590"
+   "e08_pair": "OA-579/OA-590",
+   "e08_order": 5
   },
   {
    "id": "OA-615",
@@ -2089,7 +2105,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-538/OA-615"
+   "e08_pair": "OA-538/OA-615",
+   "e08_order": 12
   },
   {
    "id": "OA-597",
@@ -2261,7 +2278,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-542/OA-723"
+   "e08_pair": "OA-542/OA-723",
+   "e08_order": 13
   },
   {
    "id": "OA-630",
@@ -2433,7 +2451,8 @@
     "E08"
    ],
    "e08_arm": "illustrated",
-   "e08_pair": "OA-701/OA-655"
+   "e08_pair": "OA-701/OA-655",
+   "e08_order": 8
   },
   {
    "id": "OA-668",
@@ -2894,7 +2913,9 @@
    ],
    "e08_arm": "footage",
    "e08_pair": "OA-701/OA-655",
-   "e08_shot": "chair sit-to-stand, arms crossed, side view from hip down"
+   "e08_shot": "chair sit-to-stand, arms crossed, side view from hip down",
+   "e08_order": 7,
+   "e08_render": "footage 0-2.0 s + reel headline band, 0.2 s crossfade into the original at 1.8 s; audio and timing unchanged (2026-12-06)"
   },
   {
    "id": "OA-710",

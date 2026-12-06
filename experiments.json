@@ -147,7 +147,8 @@
    "confidence": null,
    "decision": null,
    "note": "Proposed by ChatGPT review 2026-12-03. Footage must show the movement of the reel, not generic B-roll. Reels outside queue pos 1-56 so E01/E04/E09 stay clean.",
-   "schedule_plan": "Approved 2026-12-06: once all 7 footage arms are rendered and checked (OA-579 stairs and OA-701 chair still to film), move the 14 reels into one block right after the E09 window (currently pos 61-74), pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage). No queue change before all 14 variants are complete."
+   "schedule_plan": "Applied 2026-12-06: 14 reels in one block, pos 61-74, pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage): 582/633, 611/593, 590/579, 701/655, 577/554, 538/615, 723/542. Footage arm = real clip 0-2.0 s with the reel's headline band on top, 0.2 s crossfade into the unchanged reel; voice, captions and length identical to the original. Pair-wise analysis only.",
+   "status": "ready (all 14 variants rendered 2026-12-06)"
   },
   {
    "id": "E09",
