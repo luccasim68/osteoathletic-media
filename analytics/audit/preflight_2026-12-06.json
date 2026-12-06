@@ -1,0 +1,697 @@
+{
+ "platform": [],
+ "reels": {
+  "OA-512": [],
+  "OA-501": [],
+  "OA-631": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-516": [],
+  "OA-513": [],
+  "OA-502": [],
+  "OA-634": [],
+  "OA-517": [],
+  "OA-528": [],
+  "OA-505": [],
+  "OA-621": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cure' ... ump? One exercise made a cure about 8x more likely.  L"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cure' ...  more likely to report a cure (56 % vs 6 %).  💬 Have y"
+   }
+  ],
+  "OA-520": [],
+  "OA-514": [],
+  "OA-508": [],
+  "OA-625": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'fix' ... simple head maneuver may fix it.  Vertigo when you ro"
+   }
+  ],
+  "OA-535": [],
+  "OA-515": [],
+  "OA-521": [],
+  "OA-620": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-563": [],
+  "OA-526": [],
+  "OA-522": [],
+  "OA-649": [],
+  "OA-614": [],
+  "OA-524": [],
+  "OA-506": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-503": [],
+  "OA-618": [],
+  "OA-509": [],
+  "OA-519": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-504": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cause' ... ❌ Do weak glutes cause back pain? The link is r"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cause' ... n? The link is real. The cause isn't proven.  💬 What we"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_on_observational",
+    "msg": "causal verb with an observational source"
+   }
+  ],
+  "OA-530": [],
+  "OA-525": [],
+  "OA-537": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-507": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-549": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'caused' ... n 3 full-thickness tears caused no symptoms.  💬 Has a sh"
+   }
+  ],
+  "OA-529": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-564": [],
+  "OA-539": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-551": [],
+  "OA-569": [],
+  "OA-571": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-536": [],
+  "OA-543": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_year",
+    "msg": "source line has no year"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-570": [],
+  "OA-627": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-527": [],
+  "OA-533": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-600": [],
+  "OA-601": [],
+  "OA-540": [],
+  "OA-559": [],
+  "OA-523": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_year",
+    "msg": "source line has no year"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-650": [],
+  "OA-547": [],
+  "OA-581": [],
+  "OA-633": [],
+  "OA-598": [],
+  "OA-556": [],
+  "OA-652": [],
+  "OA-576": [],
+  "OA-691": [],
+  "OA-582": [],
+  "OA-534": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_year",
+    "msg": "source line has no year"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-541": [],
+  "OA-550": [],
+  "OA-510": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cause' ... ❌ Does bad posture cause back pain? An umbrella r"
+   }
+  ],
+  "OA-544": [],
+  "OA-593": [],
+  "OA-574": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-546": [],
+  "OA-599": [],
+  "OA-542": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-558": [],
+  "OA-611": [],
+  "OA-566": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-610": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-595": [],
+  "OA-619": [],
+  "OA-695": [],
+  "OA-511": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cause' ... s cracking your knuckles cause arthritis? One doctor te"
+   }
+  ],
+  "OA-553": [],
+  "OA-552": [],
+  "OA-573": [],
+  "OA-572": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-567": [],
+  "OA-532": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-612": [],
+  "OA-646": [],
+  "OA-518": [],
+  "OA-577": [],
+  "OA-557": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-578": [],
+  "OA-575": [],
+  "OA-531": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-647": [],
+  "OA-613": [],
+  "OA-635": [],
+  "OA-580": [],
+  "OA-538": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... ❌ Does stretching prevent muscle soreness? Barely."
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... Barely.  Does stretching prevent muscle soreness? A Cochr"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-591": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-586": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_year",
+    "msg": "source line has no year"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-596": [],
+  "OA-602": [],
+  "OA-562": [],
+  "OA-656": [],
+  "OA-700": [],
+  "OA-616": [],
+  "OA-579": [],
+  "OA-587": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-565": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-624": [],
+  "OA-545": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cause' ... ❌ Does text neck cause neck pain? In 150 young "
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_on_observational",
+    "msg": "causal verb with an observational source"
+   }
+  ],
+  "OA-609": [],
+  "OA-667": [],
+  "OA-687": [],
+  "OA-603": [],
+  "OA-548": [],
+  "OA-588": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-568": [],
+  "OA-653": [],
+  "OA-604": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'caused' ... t 8 weeks or 1 year, but caused more side effects.  💬 Ha"
+   },
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-636": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'reverse' ... ❤️ Can you reverse heart aging in your 50s?"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'Reverse' ... s? 2 years of training.  Reverse heart aging in middle ag"
+   }
+  ],
+  "OA-671": [],
+  "OA-713": [],
+  "OA-554": [],
+  "OA-589": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-583": [],
+  "OA-642": [],
+  "OA-605": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-555": [],
+  "OA-592": [],
+  "OA-678": [],
+  "OA-690": [],
+  "OA-606": [],
+  "OA-584": [],
+  "OA-644": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-560": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-607": [],
+  "OA-648": [],
+  "OA-617": [],
+  "OA-677": [],
+  "OA-721": [],
+  "OA-608": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... 🧍 How to prevent back pain: what worked a"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... nd what did not.  How to prevent back pain: exercise plus"
+   }
+  ],
+  "OA-585": [],
+  "OA-651": [],
+  "OA-561": [],
+  "OA-628": [],
+  "OA-594": [],
+  "OA-639": [],
+  "OA-658": [],
+  "OA-688": [],
+  "OA-629": [],
+  "OA-626": [],
+  "OA-590": [],
+  "OA-615": [],
+  "OA-597": [],
+  "OA-640": [],
+  "OA-632": [],
+  "OA-684": [],
+  "OA-685": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'fix' ... 😴 Can exercise fix your sleep? 66 studies. "
+   }
+  ],
+  "OA-641": [],
+  "OA-643": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ...  twist.  Do cold showers prevent illness? In a 3,018-pers"
+   },
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-661": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... ching before exercise to prevent injury? Probably not.  D"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... retching before exercise prevent injury? In 1,538 army re"
+   }
+  ],
+  "OA-664": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-622": [],
+  "OA-623": [],
+  "OA-663": [],
+  "OA-689": [],
+  "OA-723": [],
+  "OA-630": [],
+  "OA-666": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'cause' ... linked to 41 % lower all-cause death risk.  💬 How do yo"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_on_observational",
+    "msg": "causal verb with an observational source"
+   }
+  ],
+  "OA-670": [],
+  "OA-659": [],
+  "OA-637": [],
+  "OA-638": [],
+  "OA-683": [],
+  "OA-669": [],
+  "OA-674": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-645": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-676": [],
+  "OA-682": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-699": [],
+  "OA-655": [],
+  "OA-668": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... fting-technique training prevent back pain? A Cochrane re"
+   }
+  ],
+  "OA-675": [],
+  "OA-686": [],
+  "OA-660": [],
+  "OA-673": [],
+  "OA-692": [],
+  "OA-696": [],
+  "OA-679": [],
+  "OA-681": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... ❌ Do back belts prevent back pain? 14,437 worker"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ...  workers.  Do back belts prevent back pain? A Cochrane re"
+   }
+  ],
+  "OA-654": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-693": [],
+  "OA-703": [],
+  "OA-711": [],
+  "OA-657": [],
+  "OA-705": [],
+  "OA-707": [],
+  "OA-712": [],
+  "OA-662": [],
+  "OA-680": [],
+  "OA-697": [],
+  "OA-722": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-715": [],
+  "OA-665": [],
+  "OA-717": [
+   {
+    "level": "REVIEW",
+    "code": "missing_safety_line",
+    "msg": "medical/supplement topic without a 'talk to your doctor' line"
+   }
+  ],
+  "OA-709": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... ⚖️ Can exercise prevent fractures from falls?  C"
+   },
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... rom falls?  Can exercise prevent fractures from falls? A "
+   }
+  ],
+  "OA-704": [
+   {
+    "level": "REVIEW",
+    "code": "source_without_n_or_design",
+    "msg": "source line names neither n nor a review/meta design"
+   }
+  ],
+  "OA-672": [],
+  "OA-694": [],
+  "OA-718": [],
+  "OA-716": [],
+  "OA-719": [],
+  "OA-706": [],
+  "OA-714": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'prevent' ... Vitamin D or exercise to prevent falls after 70?  Vitamin"
+   }
+  ],
+  "OA-708": [],
+  "OA-720": [],
+  "OA-698": [
+   {
+    "level": "REVIEW",
+    "code": "causal_wording",
+    "msg": "'caused' ...  1 week or 3 months, but caused more side effects.  💬 Wh"
+   }
+  ],
+  "OA-702": [],
+  "OA-701": [],
+  "OA-710": []
+ }
+}
