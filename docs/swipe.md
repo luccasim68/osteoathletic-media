@@ -56,3 +56,20 @@ Our version: rep-bar scene + split-result scene in the engine; anatomy stays our
 71.3K likes, 144 comments, 1,376 reposts, 20.9K sends. About 95 s, voiced, dark minimal, chapter structure:
 versus hook (8 vs 15 + dumbbells) -> mechanism chart (fibre recruitment curves, "same top fibers?") -> study card (author badge) -> people grid for n -> calendar grid for duration -> outcome bars per muscle with "=" verdict ("statistically, no difference") -> twist (strength differed: squat +19.6 % vs +8.8 %) -> "Not the whole story" card listing 1 study / 9 per group / 8 weeks / 30-rep sets -> back to the hook with a practical rule -> brand card "one study at a time".
 Taken into the One Chart template (OC-001 v3): study card, people grid, limitations card. Still open: mechanism chart and twist slot (needs a study with a second outcome).
+
+## @youdecideyourmove - "Your Move | Training Explained" (profile seen 2026-12-06)
+4,014 followers, 32 posts (verified). Reel views visible on the grid: 219K, 183K, 166K, 162K, 142K, 138K, 108K, 103K ... lowest 6.5K. Several reels at 25-50x the follower count.
+Format: one recurring stick-figure athlete (red shirt, headband) on light grid paper, one big number or question on the cover in navy + red ("21.1 KM", "YOUR RESTING HEART RATE?", "A 10K STARTS AT KM 7"). Second series "YOUR MOVE" in serif on notebook paper: self-test checklists ("Nobody can get all four", "push-ups vs the top 5 %").
+Why it works: the grid reads as a series at thumbnail size (same character, same paper, one number), and the self-test covers invite "where am I?" - the same mechanism as our body tests.
+Our version: (1) cover rule for the grid: one number or one question, max 6 words, same position on every cover; (2) "vs the top X % for your age" self-test covers for the body_tests pillar (only with a real norm table as source, e.g. grip strength or chair-stand norms); (3) recurring figure = we already have the 3D skeleton figure, keep it on every cover. No stick figure clone, no grid-paper clone.
+
+## @signalservice.co - "Test my idea on 100 customers" (seen 2026-12-06)
+Format: sticker/collage look (red, cream, black), chapter tabs at the top (CLAIM / PROMPT / TEST / PROOF / SETUP) that light up as the reel moves, so the viewer always knows where they are and how much is left. Keyword CTA "Comment IDEA" in the reel, the caption and on the end card.
+Why it works: the chapter bar is a visible progress bar (completion), and the keyword CTA is repeated in three places.
+Our version: a thin 4-step progress bar in the safe zone for the longer reels (CLAIM / STUDY / RESULT / CATCH). Test only as its own experiment, never mixed into E01-E09.
+
+## @cryothum - "Stop chasing money" (seen 2026-12-06)
+75.5K likes, 1,366 comments, 4,520 reposts, 23.3K sends (sends = 31 % of likes).
+Format: black background, one white pictogram figure under a spotlight cone, one number or one object per beat ($600,100 / 57 % vs 43 % / a timer / a calendar "TODAY"), tiny uppercase labels, slow camera moves. No colour at all.
+Why it works: maximum contrast and one element per beat; the spotlight tells the eye where to look; the numbers carry the story.
+Our version: candidate look for the second account (household costs / energy "One Chart for everyday life"), not for osteoathletic (our look is locked).
