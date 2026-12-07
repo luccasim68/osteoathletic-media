@@ -18,7 +18,8 @@
    "result": null,
    "confidence": null,
    "decision": null,
-   "follow_up": "If moving wins by >= 5 points median hold: all future reels moving; test a stronger opener (kinetic text, before/after) next."
+   "follow_up": "If moving wins by >= 5 points median hold: all future reels moving; test a stronger opener (kinetic text, before/after) next.",
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
   },
   {
    "id": "E02",
@@ -74,7 +75,8 @@
    "result": null,
    "confidence": null,
    "decision": null,
-   "follow_up": "No pillar is declared winner after 7 reels; a strategy change needs the pattern in 3+ comparable reels, a major change needs a second 28-day round."
+   "follow_up": "No pillar is declared winner after 7 reels; a strategy change needs the pattern in 3+ comparable reels, a major change needs a second 28-day round.",
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
   },
   {
    "id": "E05",
@@ -148,7 +150,8 @@
    "decision": null,
    "note": "Proposed by ChatGPT review 2026-12-03. Footage must show the movement of the reel, not generic B-roll. Reels outside queue pos 1-56 so E01/E04/E09 stay clean.",
    "schedule_plan": "Applied 2026-12-06: 14 reels in one block, pos 60-73 (after the 2026-12-07 removals), pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage): 582/633, 611/593, 590/579, 701/655, 577/554, 538/615, 723/542. Footage arm = real clip 0-2.0 s with the reel's headline band on top, 0.2 s crossfade into the unchanged reel; voice, captions and length identical to the original. Pair-wise analysis only.",
-   "status": "ready (all 14 variants rendered 2026-12-06)"
+   "status": "ready (all 14 variants rendered 2026-12-06)",
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
   },
   {
    "id": "E09",
@@ -169,7 +172,8 @@
    "result": null,
    "confidence": null,
    "decision": null,
-   "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading."
+   "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading.",
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
   },
   {
    "id": "E10",
