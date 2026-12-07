@@ -73,3 +73,7 @@ Our version: a thin 4-step progress bar in the safe zone for the longer reels (C
 Format: black background, one white pictogram figure under a spotlight cone, one number or one object per beat ($600,100 / 57 % vs 43 % / a timer / a calendar "TODAY"), tiny uppercase labels, slow camera moves. No colour at all.
 Why it works: maximum contrast and one element per beat; the spotlight tells the eye where to look; the numbers carry the story.
 Our version: candidate look for the second account (household costs / energy "One Chart for everyday life"), not for osteoathletic (our look is locked).
+
+## @getkeyframes - "Claude alone vs with KEY FRAMES" (seen 2026-12-07)
+102 likes, 109 sends at capture. Product ad for a paid animation tool (link in bio). Format: split screen, left "Claude alone" vs right "with KEY FRAMES", same prompt, kinetic 1-3 word captions with a highlighted keyword, cartoon founder avatar in the corner, social proof (view counts) before the CTA.
+Takeaway for us: the left/right "same input, two outcomes" split is a strong versus device (we already use versus scenes). Tool itself not needed: our engine renders the same look in code.

@@ -147,7 +147,7 @@
    "confidence": null,
    "decision": null,
    "note": "Proposed by ChatGPT review 2026-12-03. Footage must show the movement of the reel, not generic B-roll. Reels outside queue pos 1-56 so E01/E04/E09 stay clean.",
-   "schedule_plan": "Applied 2026-12-06: 14 reels in one block, pos 61-74, pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage): 582/633, 611/593, 590/579, 701/655, 577/554, 538/615, 723/542. Footage arm = real clip 0-2.0 s with the reel's headline band on top, 0.2 s crossfade into the unchanged reel; voice, captions and length identical to the original. Pair-wise analysis only.",
+   "schedule_plan": "Applied 2026-12-06: 14 reels in one block, pos 60-73 (after the 2026-12-07 removals), pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage): 582/633, 611/593, 590/579, 701/655, 577/554, 538/615, 723/542. Footage arm = real clip 0-2.0 s with the reel's headline band on top, 0.2 s crossfade into the unchanged reel; voice, captions and length identical to the original. Pair-wise analysis only.",
    "status": "ready (all 14 variants rendered 2026-12-06)"
   },
   {
@@ -163,7 +163,7 @@
     "avg watch time",
     "profile visits per reach"
    ],
-   "sample_target": "14 vs 14 (queue pos 29-56, alternating within pillar, 7/7 in each half; assignment in meta/reels.json cta_variant) Updated 2026-12-06: 4 non-experiment body_tests reels (OA-691, OA-700, OA-721, OA-695) were interleaved, so the E09 window is now pos 29-60; analyse only reels with a cta_variant.",
+   "sample_target": "14 vs 14 (queue pos 29-56, alternating within pillar, 7/7 in each half; assignment in meta/reels.json cta_variant) Updated 2026-12-06: 4 non-experiment body_tests reels (OA-691, OA-700, OA-721, OA-695) were interleaved, so the E09 window is now pos 29-60; analyse only reels with a cta_variant. 2026-12-07: OA-537 was posted manually outside the window and removed from the queue; that arm now has 13 reels.",
    "start": "queue pos 29 (after the E01/E04 window)",
    "end": null,
    "result": null,
