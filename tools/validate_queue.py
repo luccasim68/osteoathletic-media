@@ -48,6 +48,9 @@ def main():
         if len(cap) > 2200: errs.append(f'{tag}: caption {len(cap)} chars (max 2200)')
         if f'v/{it["id"]}.mp4' not in tracked:
             errs.append(f'{tag}: v/{it["id"]}.mp4 not in repo')
+        if 'tiktok_url' in it:
+            if it['tiktok_url'] != BASE + 'tt/' + it['id'] + '.mp4': errs.append(f'{tag}: tiktok_url does not match id')
+            if f'v/tt/{it["id"]}.mp4' not in tracked: errs.append(f'{tag}: v/tt/{it["id"]}.mp4 not in repo')
         if first.lower() in posted_first and it['id'] not in posted:
             errs.append(f'{tag}: same caption line 1 already posted on Instagram')
         for k in ('tiktok_caption', 'yt_title', 'yt_description'):

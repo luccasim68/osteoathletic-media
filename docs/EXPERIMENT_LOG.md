@@ -21,6 +21,7 @@ Decision rule (all experiments): no winner below 7 matured reels per arm (age >=
 | E07 | New TTS voice as good as Fraser | Fraser | ElevenLabs / Google / Azure / OpenAI | blind score (6 criteria) | same 30 s script, 4 voices | Lucca knows Fraser (unblinding) | best voice >= Fraser on intelligibility and trust, cost <= budget | waiting for Lucca | needs scoring sheet: 1-5 per criterion, clips renamed A-D by a script, cost per reel in EUR, retention only after live use |
 | E08 | Real-footage opener beats illustration | illustrated | footage 0-2 s | 3 s hold | 7 pairs, pos 61-74 | footage shot in 2 locations (gym lighting vs uni), pair topics matched not identical | pair-wise: footage wins in >= 5 of 7 pairs | ready (rendered + placed 2026-12-06) | none |
 | E09 | One ask beats question + ask | two_asks | one_ask | intended action / reach (shares for Send, saves for Save) | pos 29-60, 14/14 (4 non-E09 body_tests reels interleaved 2026-12-06) | mixed target actions (Send vs Save) inside arms | compare within action type; gap >= 15 % | ready | target action must be read per reel: see meta cta_variant + share_motive; comments per reach as guard metric |
+| E11 | Motion + one big line in 0-1.5 s holds TikTok viewers longer | 7 static-cover reels, original file | 7 static-cover reels, TikTok-only file (pull-back zoom + 3-word line, 0-1.5 s) | TikTok avg watch / duration, full-watch rate | pos 1-28 (E01 static arm only), 7/7 | variant changes motion AND text; posting time; duplicates | variant >= 15 % better in both halves, >= 7 matured per arm | prepared, not started | TikTok publishing path (vidIQ) unverified |
 | E10 | Drone bed raises hold | - | - | - | not run | - | - | decided: bed on all | effect not measurable without a removal test |
 
 ## E07 scoring sheet (proposal)
@@ -34,3 +35,6 @@ Lucca scores 1-5 without knowing which provider is which. Retention is only meas
 ## E08 compaction
 
 APPLIED 2026-12-06 (all 14 variants rendered). Move the 14 E08 reels into one block right after the E09 window (now pos 61-74), pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage). Prerequisite: all 7 footage arms rendered (5 clips ready, OA-579 stairs and OA-701 chair missing). Until then the pairs stay where they are.
+
+
+Note on E08 (2026-12-07): E08 does not isolate motion. Real footage also changes visual texture and perceived authenticity; a footage win means 'real footage opener', not 'motion'.

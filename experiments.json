@@ -182,6 +182,22 @@
    "status": "not run",
    "decision": "Lucca decided 2026-12-06 to put the bed under all 223 queue reels instead of a 14/14 test. Bed is now the baseline; effect can only be read against the pre-launch legacy posts (weak comparison) or by a later test that removes it from some reels.",
    "note": "Bed: own synthesised drone (A2/E3/A3/E4, slow beating, lowpass 1.8 kHz), -10.8 dB under the voice, final loudnorm -14 LUFS, tag comment=oa_bed_v1. Script tools: addbed.sh / bed.sh (also in outputs/onechart)."
+  },
+  {
+   "id": "E11",
+   "name": "TikTok opening: immediate motion + one short line",
+   "status": "prepared 2026-12-07, not started (TikTok publishing disabled)",
+   "platform": "tiktok only",
+   "hypothesis": "On TikTok, a first 1.5 s with visible motion and one large 3-word line keeps more viewers past the first seconds than the static illustrated cover frame.",
+   "control": "7 reels with E01 static_cover opener, original file (OA-514, OA-505, OA-506, OA-631, OA-649, OA-520, OA-618)",
+   "test": "7 reels with E01 static_cover opener, TikTok-only file v/tt/OA-xxx.mp4: 0-1.5 s original frames with a 1.10 -> 1.00 pull-back zoom plus one centred line (white on dark box, fades out 1.25-1.5 s); from 1.5 s identical to the original; audio identical (OA-512, OA-526, OA-501, OA-521, OA-625, OA-516, OA-563)",
+   "assignment": "Only E01 static_cover reels (pos 1-28), so E11 does not mix with the E01 opener arm; alternated within pillar: body_tests 2/1, body_connections 2/2, pain 1/2, strength 2/2.",
+   "primary_kpi": "TikTok avg watch time / duration and full-watch rate (Windsor tiktok_organic); retention at 1-3 s from video_view_retention_percentage if available",
+   "secondary_kpi": "shares, favorites, new followers; views are NOT a success criterion",
+   "decision_rule": ">= 7 matured videos per arm (age >= 7 days); variant median avg-watch share >= 15 % higher in both halves of the window; otherwise no change",
+   "confounders": "Not a pure motion test: the variant adds motion AND a large text line; day/time of posting; duplicates (never count a duplicate as a sample); manual vs automated posting",
+   "log_fields": "per post: reel id, arm, line, first-frame treatment, tiktok post id, publish date (posted.json platforms.tiktok)",
+   "instagram": "Instagram and YouTube always get the original file; E01/E04 are analysed on Instagram only"
   }
  ]
 }
