@@ -48,3 +48,9 @@ Remaining duplicate risk with the guard in place: a manual post whose caption wa
 
 ## 7. Checks run
 validate_queue.py (220 items, 0 errors), preflight on the 7 E11 reels (0 blockers), reconcile.py dry run (exit 0 for OA-512), same-study detector unit check (Buffey 2022 flagged), JSON parse of all data files, platform toggles unchanged (instagram true, youtube false, tiktok false, keyword_cta false), daily task still disabled.
+
+## 8. Lucca's answers (2026-12-07 10:39)
+- vidIQ connector connected in his account. [F] Not yet attached to either scheduled task (list_triggers 10:45 shows no vidIQ); task connectors can only be changed in the task settings.
+- Double posts are intentional for manual drafts; he deletes the weaker copy. [F] reconcile.py now promotes the surviving copy and records the deleted id. [R] Not for queue reels in experiments, and keep the deleted copy's numbers in the weekly CSV before deleting (delete after the Monday check, or screenshot insights first).
+- Topic repeats: keep, no swap.
+- [F] Windsor tiktok_organic create_video_post checked as an alternative: private until TikTok approves Windsor's app, no AI-label field -> not usable. TikTok stays manual until vidIQ is attached to the daily task.

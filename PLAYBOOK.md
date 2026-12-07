@@ -66,7 +66,10 @@ Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in 
 - Before every scheduled publish: build live.json from Windsor (instagram, tiktok_organic, youtube; last 30 days, full captions) and run `python3 tools/reconcile.py --live live.json --ids <next id> --platforms <enabled>`. Exit 2 = already live: do not publish, record it.
 - Duplicates are recorded under platforms.<p>.duplicates (post id + time), never deleted, never counted as experiment samples.
 - Same-study repeats (same author + year already live, different video) are reported as TOPIC REPEAT. They are allowed but Lucca decides; the posting run never reorders the queue by itself.
-- Manual posting: paste the caption from queue.json unchanged, tap publish once, then tell Claude or let the Monday check reconcile.
+- Manual posting: paste the caption from queue.json unchanged, then tell Claude or let the Monday check reconcile.
+- Lucca's manual double-post practice (decided 2026-12-07): for his own drafts he may post twice and delete the weaker copy. reconcile.py then promotes the surviving copy to primary and keeps the deleted id under "deleted". Never for queue reels in a running experiment (E01, E04, E08, E09, E11) and never by the automation: one publish per reel per platform.
+- Topic repeats in pos 1-60 (OA-512, 501, 514, 521, 524, 543) stay in place (Lucca 2026-12-07: allowed, no swap).
+- TikTok path: Windsor tiktok_organic cannot be used for publishing (posts stay private until TikTok approves Windsor's app, no AI-label field, verified URL domains only). Automated TikTok needs vidIQ attached to the daily task; until then TikTok is posted by hand.
 
 ## Content strategy guard (2026-12-07)
 - No change to the content plan from the current samples (Instagram n = 9 matured, TikTok n = 8).

@@ -100,6 +100,26 @@ def main():
         if len(ps) > 1:
             rep["duplicates"].append({"platform": pf, "reel": rid, "posts": sorted((x["posted_utc"], str(x["post_id"])) for x in ps)})
 
+    # Lucca deletes the weaker copy of a double post: if a recorded primary id is gone but a
+    # recorded duplicate is still live, the surviving copy becomes the primary (--apply only).
+    live_ids = {(p["platform"], str(p["post_id"])) for p in live}
+    oldest = min((p["posted_utc"] for p in live), default="9999")
+    rep["promoted"] = []
+    for e in posted:
+        for pf, v in e["platforms"].items():
+            pid = str(v.get("media_id") or v.get("post_id") or "")
+            if not pid or (pf, pid) in live_ids or v.get("posted_utc", "0") < oldest:
+                continue
+            alive = [d for d in v.get("duplicates", []) if isinstance(d, dict) and (pf, str(d["post_id"])) in live_ids]
+            if alive:
+                rep["promoted"].append((e["id"], pf, pid, alive[0]["post_id"]))
+                if a.apply:
+                    v.setdefault("deleted", []).append({"post_id": pid, "posted_utc": v.get("posted_utc")})
+                    v["media_id" if pf == "instagram" else "post_id"] = str(alive[0]["post_id"]); v["posted_utc"] = alive[0]["posted_utc"]
+                    v["duplicates"] = [d for d in v["duplicates"] if d is not alive[0]]
+    for r in rep["promoted"]:
+        print("  PRIMARY DELETED, surviving copy promoted", r)
+
     ids = a.ids.split(",") if a.ids else [queue[0]["id"]]
     matched = {(pf, r) for pf, _, r in rep["by_id"] + rep["by_first_line"]}
     for qid in ids:
@@ -131,7 +151,7 @@ def main():
         print("  BLOCKED", b)
     if a.json:
         json.dump(rep, open(a.json, "w"), indent=1, ensure_ascii=False, default=str)
-    if a.apply and rep["by_first_line"]:
+    if a.apply and (rep["by_first_line"] or rep["promoted"]):
         byid = {e["id"]: e for e in posted if e["id"]}
         for pf, pid, rid in rep["by_first_line"]:
             if rid.startswith("legacy:") or rid not in [i["id"] for i in queue] + list(byid):
