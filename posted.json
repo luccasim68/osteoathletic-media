@@ -231,6 +231,17 @@
      "note": "posted manually by Lucca"
     }
    }
+  },
+  {
+   "id": "OA-512",
+   "first_line": "Sitting-rising test: can you get up off the floor without using your hands?",
+   "platforms": {
+    "youtube": {
+     "status": "publishing",
+     "started_utc": "2026-12-07T23:04:00Z",
+     "note": "YouTube pilot (technical validation), approved by Lucca 2026-12-08 00:03"
+    }
+   }
   }
  ]
 }
