@@ -25,7 +25,9 @@
   "category_id": "27",
   "privacy_status": "public",
   "made_for_kids": false,
-  "note": "Windsor upload_video (public URL, max 100 MB, 100 uploads/day). Channel \"Osteoathletic\" connected 2026-12-02, Windsor account id 145937."
+  "note": "Windsor upload_video (public URL, max 100 MB, 100 uploads/day). Channel \"Osteoathletic\" connected 2026-12-02, Windsor account id 145937.",
+  "every_n_days": 2,
+  "cadence_note": "Lucca 2026-12-08: YouTube one Short every 2 days (queue lasts ~1.5 years there); Instagram and TikTok daily. The run skips YouTube when the last YouTube publish in posted.json is less than 44 hours old."
  },
  "keyword_cta": {
   "enabled": false,

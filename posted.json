@@ -237,9 +237,13 @@
    "first_line": "Sitting-rising test: can you get up off the floor without using your hands?",
    "platforms": {
     "youtube": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-07T23:04:00Z",
-     "note": "YouTube pilot (technical validation), approved by Lucca 2026-12-08 00:03"
+     "note": "YouTube pilot (technical validation), approved by Lucca 2026-12-08 00:03",
+     "post_id": "7AWmx7haWvI",
+     "posted_utc": "2026-12-07T23:05:00Z",
+     "url": "https://www.youtube.com/watch?v=7AWmx7haWvI",
+     "verify": "Windsor: uploaded as public on account 145937 (channel Osteoathletic). Logged-out visibility check by Lucca pending."
     }
    }
   }
