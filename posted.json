@@ -175,19 +175,30 @@
      "media_id": "18653370022042812",
      "posted_utc": "2026-12-02T08:09:22Z",
      "duplicates": [
-      "18128987053928489 (2026-12-02T08:09:11Z)",
-      "18094976357701143 (2026-12-06T08:38:39Z)"
+      {
+       "post_id": "18128987053928489",
+       "posted_utc": "2026-12-02T08:09:11Z"
+      },
+      {
+       "post_id": "18094976357701143",
+       "posted_utc": "2026-12-06T08:38:39Z"
+      }
      ],
-     "note": "posted manually by Lucca"
+     "note": "posted manually by Lucca",
+     "duplicates_note": "kept for the record; never counted as experiment samples"
     },
     "tiktok": {
      "status": "published",
      "post_id": "7714616517140270358",
      "posted_utc": "2026-12-02T08:12:23Z",
      "duplicates": [
-      "7714618170853575958 (2026-12-02T08:18:48Z)"
+      {
+       "post_id": "7714618170853575958",
+       "posted_utc": "2026-12-02T08:18:48Z"
+      }
      ],
-     "note": "posted manually by Lucca"
+     "note": "posted manually by Lucca",
+     "duplicates_note": "kept for the record; never counted as experiment samples"
     }
    }
   },

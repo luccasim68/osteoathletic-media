@@ -60,6 +60,21 @@ Idempotent by design: a reel is never published twice on the same platform.
 
 Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in vidIQ (canPublish true); the three creator settings still need Lucca's answer. YouTube must be connected in Windsor (Brand Account). Each platform switches on with `enabled: true` only after Lucca's Go.
 
+## Duplicate prevention (2026-12-07, after ChatGPT review)
+- One publish per reel per platform. Never call a publish action twice; on error verify live before any retry.
+- Identity order: (1) platform post id recorded in posted.json, incl. its duplicates; (2) exact first line (YouTube: title, TikTok: caption prefix) as fallback only; (3) near matches are reported for review, never applied.
+- Before every scheduled publish: build live.json from Windsor (instagram, tiktok_organic, youtube; last 30 days, full captions) and run `python3 tools/reconcile.py --live live.json --ids <next id> --platforms <enabled>`. Exit 2 = already live: do not publish, record it.
+- Duplicates are recorded under platforms.<p>.duplicates (post id + time), never deleted, never counted as experiment samples.
+- Same-study repeats (same author + year already live, different video) are reported as TOPIC REPEAT. They are allowed but Lucca decides; the posting run never reorders the queue by itself.
+- Manual posting: paste the caption from queue.json unchanged, tap publish once, then tell Claude or let the Monday check reconcile.
+
+## Content strategy guard (2026-12-07)
+- No change to the content plan from the current samples (Instagram n = 9 matured, TikTok n = 8).
+- Fascia and sleep are follow-up candidates, not winners. Self-test reels are an opening/packaging question (high skip at 0-3 s), not proof the format fails.
+
+## TikTok-only files (E11)
+- A queue item may carry tiktok_url (v/tt/OA-xxx.mp4). TikTok posts that file; Instagram and YouTube always post url.
+
 ## Caption rules (hard, enforced by the validator)
 - Max 5 hashtags, no repeats, only "-" (no long dashes, also in TikTok/YouTube text), max 2200 chars, unique line 1, YouTube title max 100 chars.
 - Line 1: hook with search words, max 125 chars, target about 60. Line 2: the concrete study result. Then comment question, source + caveat, CTA, hashtags.
