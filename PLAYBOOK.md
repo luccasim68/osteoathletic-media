@@ -60,6 +60,10 @@ Idempotent by design: a reel is never published twice on the same platform.
 
 Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in vidIQ (canPublish true); the three creator settings still need Lucca's answer. YouTube must be connected in Windsor (Brand Account). Each platform switches on with `enabled: true` only after Lucca's Go.
 
+## Launch status (2026-12-08)
+- YouTube pilot passed (OA-512, 7AWmx7haWvI). Cadence: Instagram, TikTok, YouTube daily.
+- Automation waits for Lucca: first he uploads his remaining Instagram drafts by hand, reinstalls Instagram to free storage, then gives Go. On Go: enable youtube + tiktok in platforms.json, set task v2 (trig_01SsjuAPqHmaAHnDaE6TaXqb) to CRON_TZ=Europe/Berlin 30 0 * * *, enable it, delete the old task v1 (trig_01FyBvfCkt5d5Scgg7jDGpCs) with Lucca's confirmation.
+
 ## Duplicate prevention (2026-12-07, after ChatGPT review)
 - One publish per reel per platform. Never call a publish action twice; on error verify live before any retry.
 - Identity order: (1) platform post id recorded in posted.json, incl. its duplicates; (2) exact first line (YouTube: title, TikTok: caption prefix) as fallback only; (3) near matches are reported for review, never applied.
