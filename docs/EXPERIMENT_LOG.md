@@ -38,3 +38,6 @@ APPLIED 2026-12-06 (all 14 variants rendered). Move the 14 E08 reels into one bl
 
 
 Note on E08 (2026-12-07): E08 does not isolate motion. Real footage also changes visual texture and perceived authenticity; a footage win means 'real footage opener', not 'motion'.
+
+
+Priority after launch (2026-12-09): 1) E07 voice blind test, offline, Fraser stays control; 2) ranking carousel as a small labelled batch after the first stable week; 3) recurring-character series after image credits are replenished. E08 and E11 run as placed. E11 is posted only where the TikTok file is used: while TikTok is manual, Lucca posts v/tt files for the 7 variant reels by hand.

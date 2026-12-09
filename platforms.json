@@ -15,7 +15,9 @@
   "isAiGenerated": true,
   "note": "Connected 2026-12-02 (canPublish true). privacyLevel/allowComment/musicUsageConfirmed are the creator's choice: set only from Lucca's explicit answer. Windsor TikTok stays unused (private-only, unverified URL domains). Import test 2026-12-02: vidiq_video_upload from the Pages URL works (status ready, 0 credits). Creator settings confirmed by Lucca 2026-12-02 16:11: public, comments on, TikTok Music Usage Confirmation accepted.",
   "isAiGenerated_note": "Set true on 2026-12-05 (ChatGPT pre-launch review): reels use a synthetic narrator voice as a core element and TikTok's API field is_aigc covers AI-generated content broadly; the label does not reduce distribution by itself. Correct disclosure over reach.",
-  "brandOrganic_rule": "Decided 2026-12-06: set brandOrganic=true (TikTok 'Your brand' / Promotional content) only when the post actively promotes osteoathletic's own offer (Test Card, PDF lead magnet, keyword CTA, link to the site). Science-only reels: false. Independent of isAiGenerated, which stays true for every post. vidIQ draft_create supports the brandOrganic field."
+  "brandOrganic_rule": "Decided 2026-12-06: set brandOrganic=true (TikTok 'Your brand' / Promotional content) only when the post actively promotes osteoathletic's own offer (Test Card, PDF lead magnet, keyword CTA, link to the site). Science-only reels: false. Independent of isAiGenerated, which stays true for every post. vidIQ draft_create supports the brandOrganic field.",
+  "automation_allowed": false,
+  "automation_note": "2026-12-09 (ChatGPT review, Lucca): TikTok automation OFF. TikTok restricts Direct Post clients (unaudited = private only; an upload utility only for accounts managed by the developer/team is listed as unacceptable). Manual public posts do not validate the vidIQ/API path. Stays manual until Lucca has written confirmation from vidIQ that its integration is audited/approved for public posting and fits this use. No workaround."
  },
  "youtube": {
   "enabled": false,
@@ -38,5 +40,6 @@
   "line": "💬 Comment TEST and we will send you the free Osteoathletic 5 Test Card.",
   "note": "ManyChat flow TEST live and tested end to end on 2026-12-03 (comment -> public reply -> DM with button -> PDF https://osteoathletic.netlify.app/5-test-card.pdf). Stays OFF for the daily run on purpose: every body_tests reel in the queue is in an experiment (E01/E04 pos 1-28, E09 pos 29-56, E08), and an extra ask would confound them. Keyword CTA is used only in reels built for it (OA-724, posted manually on Instagram) and works on Instagram only, never in TikTok/YouTube captions.",
   "manychat_live": "2026-12-03"
- }
+ },
+ "launch_plan": "2026-12-09: launch Instagram + YouTube first (daily), TikTok manual. Gate: scheduled task connectors reduced to Claude Code Remote + Windsor (+ vidIQ only if TikTok is ever approved)."
 }

@@ -1,0 +1,4 @@
+{
+ "note": "Set by the posting run when a platform must stop (duplicate, non-public, wrong account, missing post id, reconciliation failure, connector/permission error, uncertain publish). Only Lucca clears an entry.",
+ "halted": {}
+}

@@ -60,6 +60,14 @@ Idempotent by design: a reel is never published twice on the same platform.
 
 Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in vidIQ (canPublish true); the three creator settings still need Lucca's answer. YouTube must be connected in Windsor (Brand Account). Each platform switches on with `enabled: true` only after Lucca's Go.
 
+## Final pre-launch decisions (2026-12-09, ChatGPT review, applied)
+1. TikTok automation OFF (platforms.json tiktok.automation_allowed=false). TikTok stays manual until vidIQ confirms in writing that its integration is audited/approved for public Direct Post and fits this use. No workaround.
+2. Hard gate: each scheduled task carries only the connectors it needs (posting: Claude Code Remote + Windsor; weekly: Claude Code Remote + Windsor). A prompt that forbids a connector does not remove the permission. If the task settings cannot remove them, the task stays disabled.
+3. Launch order: Lucca finishes + verifies his drafts (compare with queue/posted.json, captions unchanged) -> Instagram reinstall -> final reconciliation dry run -> Go -> Instagram + YouTube daily.
+4. First 7 days: report every run (queue id, platform, status, post id, public URL, visibility, reconciliation result, connector/permission issues). No blind retry of an uncertain publish. Stop conditions write halt.json and stop that platform until Lucca clears it.
+5. Day 7: review operational reliability separately from content; no content winners from one week; E08 and E11 stay in place with their controls.
+6. Experiment priority after launch: E07 voice blind test (offline) -> ranking carousel, limited batch after the first stable week -> recurring-character series after image credits. No queue change for these without documenting it.
+
 ## Launch status (2026-12-08)
 - YouTube pilot passed (OA-512, 7AWmx7haWvI). Cadence: Instagram, TikTok, YouTube daily.
 - Automation waits for Lucca: first he uploads his remaining Instagram drafts by hand, reinstalls Instagram to free storage, then gives Go. On Go: enable youtube + tiktok in platforms.json, set task v2 (trig_01SsjuAPqHmaAHnDaE6TaXqb) to CRON_TZ=Europe/Berlin 30 0 * * *, enable it, delete the old task v1 (trig_01FyBvfCkt5d5Scgg7jDGpCs) with Lucca's confirmation.
