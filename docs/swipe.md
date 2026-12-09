@@ -77,3 +77,15 @@ Our version: candidate look for the second account (household costs / energy "On
 ## @getkeyframes - "Claude alone vs with KEY FRAMES" (seen 2026-12-07)
 102 likes, 109 sends at capture. Product ad for a paid animation tool (link in bio). Format: split screen, left "Claude alone" vs right "with KEY FRAMES", same prompt, kinetic 1-3 word captions with a highlighted keyword, cartoon founder avatar in the corner, social proof (view counts) before the CTA.
 Takeaway for us: the left/right "same input, two outcomes" split is a strong versus device (we already use versus scenes). Tool itself not needed: our engine renders the same look in code.
+
+## @neuroglobe - Neuroglobe Brain Health (seen 2026-12-09)
+777K followers, 1,002 posts. Three formats side by side on the reels grid:
+- Illustrated scenes with ONE recurring character (man in a blue shirt) in everyday situations (stairs, laundry, writing, drinking creatine), dark navy palette, the relevant body part glows, one underlined keyword in the caption: 2.8M, 735K, 400K, 321K, 211K, 101K views.
+- Light infographic reels (neuroplasticity diagrams): 41-60K.
+- Podcast clips with experts: 30-88K.
+Takeaway: the recurring-character scenes beat the other formats 5-30x on the same account. Our look (navy, one accent blue, underlined keyword) is the same family; what we lack is the recurring protagonist (planned in the visual-style skill, never built). Topics overlap with our queue (creatine, stairs/legs, chores as movement, exercise). Monetised via neuroglobe.store.
+Our version (after launch, needs image credits): own protagonist (about 55, own design, no look-alike), 7 vs 7 test against current style.
+
+## @artem.novitckii - "10 Claude skills, progressively more powerful" carousel (seen 2026-12-09)
+6,200 likes, 2,293 comments, 5,995 sends. Ranked list, ascending bar chart cover, one slide per item with before/after, last slide "Comment SKILLS".
+Our version: carousel "N exercises ranked by fall-risk reduction in trials", one effect size + source per slide, last slide "Comment TEST".
