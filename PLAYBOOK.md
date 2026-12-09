@@ -70,7 +70,7 @@ Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in 
 
 ## Launch status (2026-12-08)
 - YouTube pilot passed (OA-512, 7AWmx7haWvI). Cadence: Instagram, TikTok, YouTube daily.
-- Automation waits for Lucca: first he uploads his remaining Instagram drafts by hand, reinstalls Instagram to free storage, then gives Go. On Go: enable youtube + tiktok in platforms.json, set task v2 (trig_01Xqa8LYcQvXTXrkZkcPvstH (v3; v2 trig_01SsjuAPqHmaAHnDaE6TaXqb retired)) to CRON_TZ=Europe/Berlin 30 0 * * *, enable it, delete the old task v1 (trig_01FyBvfCkt5d5Scgg7jDGpCs) with Lucca's confirmation.
+- Automation waits for Lucca: first he uploads his remaining Instagram drafts by hand, reinstalls Instagram to free storage, then gives Go. On Go: enable youtube + tiktok in platforms.json, set task v2 (trig_01KQEkeA2S1PfFcYLBj2jjwc (live 2026-12-09; v1-v3 retired)) to CRON_TZ=Europe/Berlin 30 0 * * *, enable it, delete the old task v1 (trig_01FyBvfCkt5d5Scgg7jDGpCs) with Lucca's confirmation.
 
 ## Duplicate prevention (2026-12-07, after ChatGPT review)
 - One publish per reel per platform. Never call a publish action twice; on error verify live before any retry.
@@ -157,3 +157,12 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Pack 1 (10.-19.12.): OA-512, 501, 631, 513, 502, 634, 517, 528, 505, 516 (OA-516 moved to day 10: LIFTMOR went live on TikTok 08.12.). E11 files used where tiktok_url exists. Checked 09.12. with reconcile.py: none already live on TikTok.
 - Queue order is unchanged; posted.json is filled by the weekly reconcile (caption prefix match).
 - vidIQ answered 09.12.: TikTok publishing is not supported in vidIQ (research only), nothing can be confirmed. vidIQ route closed. TikTok stays on TikTok Studio scheduling until Lucca decides otherwise.
+
+## Launch 2026-12-09
+- Go by Lucca 2026-12-09 12:20. Daily task "osteoathletic Reel täglich posten (IG + YouTube + TikTok)" trig_01KQEkeA2S1PfFcYLBj2jjwc, CRON_TZ=Europe/Berlin 30 0 * * *, enabled. First run night 09./10.12.
+- Connectors on the task: Claude Code Remote, Windsor, Buffer (+ Claude Docs built-in, Stripe/Cal.com listed but not authenticated). Buffer limited by prompt to the TikTok channel and create/read tools.
+- Instagram + YouTube via Windsor. TikTok via Buffer (Lucca's decision; vidIQ has no TikTok publishing). AI-generated flag mandatory; no flag support -> halt tiktok.
+- First automated TikTok post is the pilot: Lucca confirms public, AI label, account; then set verified_by_lucca true in posted.json.
+- Final reconciliation 2026-12-09 12:22 (dry run, fresh Instagram/TikTok/YouTube data, first 10 queue items): nothing already live on Instagram or TikTok; OA-512 already on YouTube (pilot) -> YouTube starts with the next item. TOPIC REPEAT lines (OA-512, 501, 516, 505) kept per Lucca. Duplicate groups are Lucca's own manual double posts.
+- TikTok pack 1 (TikTok Studio) is obsolete once the Buffer pilot passes. Do not schedule it in parallel.
+- Weekly check: trig_0175jDYrfS1N64S2o4A8DovX (Mon 10:13).
