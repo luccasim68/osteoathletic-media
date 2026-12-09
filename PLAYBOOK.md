@@ -70,7 +70,7 @@ Status 2026-12-02: Buffer dropped (did not work for Lucca). TikTok connected in 
 
 ## Launch status (2026-12-08)
 - YouTube pilot passed (OA-512, 7AWmx7haWvI). Cadence: Instagram, TikTok, YouTube daily.
-- Automation waits for Lucca: first he uploads his remaining Instagram drafts by hand, reinstalls Instagram to free storage, then gives Go. On Go: enable youtube + tiktok in platforms.json, set task v2 (trig_01SsjuAPqHmaAHnDaE6TaXqb) to CRON_TZ=Europe/Berlin 30 0 * * *, enable it, delete the old task v1 (trig_01FyBvfCkt5d5Scgg7jDGpCs) with Lucca's confirmation.
+- Automation waits for Lucca: first he uploads his remaining Instagram drafts by hand, reinstalls Instagram to free storage, then gives Go. On Go: enable youtube + tiktok in platforms.json, set task v2 (trig_01Xqa8LYcQvXTXrkZkcPvstH (v3; v2 trig_01SsjuAPqHmaAHnDaE6TaXqb retired)) to CRON_TZ=Europe/Berlin 30 0 * * *, enable it, delete the old task v1 (trig_01FyBvfCkt5d5Scgg7jDGpCs) with Lucca's confirmation.
 
 ## Duplicate prevention (2026-12-07, after ChatGPT review)
 - One publish per reel per platform. Never call a publish action twice; on error verify live before any retry.
