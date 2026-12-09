@@ -156,4 +156,4 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Until vidIQ confirms in writing that its TikTok integration is audited for public posting, TikTok is scheduled by Lucca in TikTok Studio (web), packs of 10, 00:30 Berlin, AI-generated content label on, visibility everyone.
 - Pack 1 (10.-19.12.): OA-512, 501, 631, 513, 502, 634, 517, 528, 505, 516 (OA-516 moved to day 10: LIFTMOR went live on TikTok 08.12.). E11 files used where tiktok_url exists. Checked 09.12. with reconcile.py: none already live on TikTok.
 - Queue order is unchanged; posted.json is filled by the weekly reconcile (caption prefix match).
-- vidIQ written confirmation requested 09.12.
+- vidIQ answered 09.12.: TikTok publishing is not supported in vidIQ (research only), nothing can be confirmed. vidIQ route closed. TikTok stays on TikTok Studio scheduling until Lucca decides otherwise.
