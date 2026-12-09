@@ -151,3 +151,9 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Paid product only after a demand signal (repeated requests, tracker actually used, ~20 conversations or a small pre-order round). First idea: a 4-week starter kit, beta price $19-29, general fitness education, no individual medical advice.
 - Platform payouts are a late bonus (thresholds valid as checked on 2026-12-02; re-check before any monetization decision): YouTube YPP ad revenue today needs 1,000 subs + 10M Shorts views in 90 days; from 1 Feb 2027 new channels need 8,000 watch hours or 20M Shorts views. TikTok Creator Rewards needs 10,000 followers + 100,000 views in 30 days, 18+, and only videos over 1 minute earn.
 - Pin rule (Lucca): pin the most viral reel. Currently that is the fascia reel (1,404 reach).
+
+## TikTok interim: TikTok Studio scheduler (2026-12-09, Lucca)
+- Until vidIQ confirms in writing that its TikTok integration is audited for public posting, TikTok is scheduled by Lucca in TikTok Studio (web), packs of 10, 00:30 Berlin, AI-generated content label on, visibility everyone.
+- Pack 1 (10.-19.12.): OA-512, 501, 631, 513, 502, 634, 517, 528, 505, 516 (OA-516 moved to day 10: LIFTMOR went live on TikTok 08.12.). E11 files used where tiktok_url exists. Checked 09.12. with reconcile.py: none already live on TikTok.
+- Queue order is unchanged; posted.json is filled by the weekly reconcile (caption prefix match).
+- vidIQ written confirmation requested 09.12.
