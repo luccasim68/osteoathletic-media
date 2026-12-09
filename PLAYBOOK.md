@@ -159,7 +159,7 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - vidIQ answered 09.12.: TikTok publishing is not supported in vidIQ (research only), nothing can be confirmed. vidIQ route closed. TikTok stays on TikTok Studio scheduling until Lucca decides otherwise.
 
 ## Launch 2026-12-09
-- Go by Lucca 2026-12-09 12:20. Daily task "osteoathletic Reel täglich posten (IG + YouTube + TikTok)" trig_01KQEkeA2S1PfFcYLBj2jjwc, CRON_TZ=Europe/Berlin 30 0 * * *, enabled. First run night 09./10.12.
+- Go by Lucca 2026-12-09 12:20, withdrawn 12:32 ("noch nicht heute, ich gebe das Go"): task is DISABLED until Lucca says Go. Daily task "osteoathletic Reel täglich posten (IG + YouTube + TikTok)" trig_01KQEkeA2S1PfFcYLBj2jjwc, CRON_TZ=Europe/Berlin 30 0 * * *, enabled. First run night 09./10.12.
 - Connectors on the task: Claude Code Remote, Windsor, Buffer (+ Claude Docs built-in, Stripe/Cal.com listed but not authenticated). Buffer limited by prompt to the TikTok channel and create/read tools.
 - Instagram + YouTube via Windsor. TikTok via Buffer (Lucca's decision; vidIQ has no TikTok publishing). AI-generated flag mandatory; no flag support -> halt tiktok.
 - First automated TikTok post is the pilot: Lucca confirms public, AI label, account; then set verified_by_lucca true in posted.json.
