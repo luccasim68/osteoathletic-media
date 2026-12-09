@@ -89,3 +89,9 @@ Our version (after launch, needs image credits): own protagonist (about 55, own 
 ## @artem.novitckii - "10 Claude skills, progressively more powerful" carousel (seen 2026-12-09)
 6,200 likes, 2,293 comments, 5,995 sends. Ranked list, ascending bar chart cover, one slide per item with before/after, last slide "Comment SKILLS".
 Our version: carousel "N exercises ranked by fall-risk reduction in trials", one effect size + source per slide, last slide "Comment TEST".
+
+## tomxsystems - "0% Higgsfield, 100% Claude" (seen 2026-12-09, Lucca screen recording)
+- Format: phone/laptop on a desk filmed for real, hologram motion graphics (agent map, "Nine agents. One team.") composited over the screen. Hook = on-screen claim + Claude logo, 0-2 s. Length ~1:14.
+- Numbers at 12:24: 4,776 likes, 4,983 comments, 92 reposts, 3,316 shares. Comments > likes because of the keyword ask "DM/comment 'AI' and I'll send the prompt" (comment-to-DM funnel). Shares 0.7 per like = strong send signal.
+- Rule for us: the keyword funnel inflates comments and sends; we have the same mechanism ready (ManyChat TEST, Test Card) but OFF in the experiment window (E01/E04/E09/E08). Candidate after the first experiment read: 1 keyword reel per week outside experiment slots.
+- Visual idea (later, own production): real footage of a hand/phone + coded overlay (our canvas engine), not Higgsfield. Fits the E08 footage-opener finding if it wins.
