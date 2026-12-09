@@ -19,10 +19,25 @@
   "automation_allowed": true,
   "automation_note": "2026-12-09 12:20 Lucca: TikTok automatic via Buffer (official TikTok partner, direct posting, AI-generated flag supported via API/MCP). vidIQ route closed (vidIQ: no TikTok publishing). First automated TikTok post = pilot: the run must verify public + AI label + correct account in the report; any doubt -> halt tiktok. Old vidIQ fields below are historical.",
   "buffer": {
-   "channel_id": null,
+   "channel_id": "6b193b4d5ead0a865d6bc9f3",
    "channel_rule": "Use the single Buffer channel with service tiktok for the osteoathletic account. Zero or several matches -> halt tiktok. Channel must publish automatically (not reminder/notification posting), otherwise halt.",
    "ai_generated": true,
-   "mode": "shareNow"
+   "mode": "shareNow",
+   "organization_id": "6b0f594ecac8b0d66984ce99",
+   "channel_name": "osteoathletic (tiktok.com/@osteoathletic)",
+   "create_post": {
+    "channelId": "6b193b4d5ead0a865d6bc9f3",
+    "schedulingType": "automatic",
+    "mode": "shareNow",
+    "metadata": {
+     "tiktok": {
+      "isAiGenerated": true
+     }
+    },
+    "assets": "[{video:{id:<upload_asset id>}}]",
+    "text": "item.tiktok_caption"
+   },
+   "verified": "2026-12-09 12:31: channel connected, not disconnected/locked, defaultToReminders false; create_post schema has metadata.tiktok.isAiGenerated and schedulingType automatic."
   }
  },
  "youtube": {
