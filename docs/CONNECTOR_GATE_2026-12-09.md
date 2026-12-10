@@ -34,3 +34,7 @@ Per-task connector list in the app is display-only, so the tasks were recreated 
 No Gmail, Drive, Calendar, Buffer, vidIQ, Higgsfield, Netlify, Viexmax, Supabase, Wix, Canva, Spotify, Goodnotes on the new tasks.
 Note: if Lucca reconnects any of those at account level, new tasks would inherit them again; existing tasks keep their stored list.
 On Go: use v3 (set cron CRON_TZ=Europe/Berlin 30 0 * * *, enable). permission_mode stays auto (Lucca's choice).
+
+## Update 2026-12-10 11:57 Berlin - Buffer hardened
+- Lucca re-authenticated Buffer and set Delete Post + Edit Post to Blocked: both tools are no longer offered in the session (verified).
+- TikTok channel 6b193b4d5ead0a865d6bc9f3 (@osteoathletic): connected, not locked, defaultToReminders false (get_channel).
