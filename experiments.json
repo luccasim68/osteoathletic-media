@@ -19,7 +19,8 @@
    "confidence": null,
    "decision": null,
    "follow_up": "If moving wins by >= 5 points median hold: all future reels moving; test a stronger opener (kinetic text, before/after) next.",
-   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
   },
   {
    "id": "E02",
@@ -76,7 +77,8 @@
    "confidence": null,
    "decision": null,
    "follow_up": "No pillar is declared winner after 7 reels; a strategy change needs the pattern in 3+ comparable reels, a major change needs a second 28-day round.",
-   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
   },
   {
    "id": "E05",
@@ -151,7 +153,8 @@
    "note": "Proposed by ChatGPT review 2026-12-03. Footage must show the movement of the reel, not generic B-roll. Reels outside queue pos 1-56 so E01/E04/E09 stay clean.",
    "schedule_plan": "Applied 2026-12-06: 14 reels in one block, pos 60-73 (after the 2026-12-07 removals), pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage): 582/633, 611/593, 590/579, 701/655, 577/554, 538/615, 723/542. Footage arm = real clip 0-2.0 s with the reel's headline band on top, 0.2 s crossfade into the unchanged reel; voice, captions and length identical to the original. Pair-wise analysis only.",
    "status": "ready (all 14 variants rendered 2026-12-06)",
-   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
   },
   {
    "id": "E09",
@@ -173,7 +176,8 @@
    "confidence": null,
    "decision": null,
    "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading.",
-   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result."
+   "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
   },
   {
    "id": "E10",
@@ -197,7 +201,8 @@
    "decision_rule": ">= 7 matured videos per arm (age >= 7 days); variant median avg-watch share >= 15 % higher in both halves of the window; otherwise no change",
    "confounders": "Not a pure motion test: the variant adds motion AND a large text line; day/time of posting; duplicates (never count a duplicate as a sample); manual vs automated posting",
    "log_fields": "per post: reel id, arm, line, first-frame treatment, tiktok post id, publish date (posted.json platforms.tiktok)",
-   "instagram": "Instagram and YouTube always get the original file; E01/E04 are analysed on Instagram only"
+   "instagram": "Instagram and YouTube always get the original file; E01/E04 are analysed on Instagram only",
+   "weekly_2026-12-14": "0 E11 reels on TikTok (no tiktok_url file posted; posting task disabled). 0/0 matured per arm. Not started, no result."
   }
  ]
 }
