@@ -95,3 +95,10 @@ Our version: carousel "N exercises ranked by fall-risk reduction in trials", one
 - Numbers at 12:24: 4,776 likes, 4,983 comments, 92 reposts, 3,316 shares. Comments > likes because of the keyword ask "DM/comment 'AI' and I'll send the prompt" (comment-to-DM funnel). Shares 0.7 per like = strong send signal.
 - Rule for us: the keyword funnel inflates comments and sends; we have the same mechanism ready (ManyChat TEST, Test Card) but OFF in the experiment window (E01/E04/E09/E08). Candidate after the first experiment read: 1 keyword reel per week outside experiment slots.
 - Visual idea (later, own production): real footage of a hand/phone + coded overlay (our canvas engine), not Higgsfield. Fits the E08 footage-opener finding if it wins.
+
+## aiagently - "100 Things to Install in Claude" carousel (seen 2026-12-14, Lucca screen recording)
+- Format: 12-slide carousel. Slide 1 = face + big claim "100 Things to Install in Claude" + logo wall. Slides 2-11 = one "team" each (design, research, office, SEO, marketing, ads, social, growth, expert), 6 tools per slide as uniform cards, slide header "TEAM n OF 10", progress bar "TEAM 3/10 - 30%" + "NEXT TEAM", recurring pixel mascot. Slide 12 = "Want all 100?" -> comment keyword.
+- Numbers after 5 days: 4,132 likes, 3,742 comments, 265 reposts, 4,825 shares. Shares > likes = people send it on; comments ~ likes = keyword funnel ("Comment 100").
+- What carries it: (1) big number promise, (2) collection/ranking that is worth saving and sending, (3) visible progress through the slides (bar + counter) keeps people swiping, (4) the full list is held back for the DM.
+- Rule for us: this is the format for the planned "limited ranking-carousel batch" (experiment priority 2). osteoathletic version: e.g. "30 tests/exercises after 40, ranked by evidence", 10 slides x 3 items, progress bar "3/10", grade per item (strong / moderate / weak evidence), last slide keyword TEST -> full PDF. Same template works for Account A (everyday problems, "when to see a doctor") and Account B (exercise library).
+- Do not copy: mascot, layout 1:1, "100" claim without 100 real items.
