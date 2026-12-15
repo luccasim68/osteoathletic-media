@@ -4,7 +4,7 @@ Decisions taken over: 77 REVIEW hints are cleared position by position before po
 
 | # | Check | Owner | Status 2026-12-15 |
 |---|---|---|---|
-| 1 | Customer-mail task has Gmail only | Lucca (switch Windsor + Buffer off), Claude (recreate, list_triggers) | OPEN: trig_01AGDW1H3wh2FGaUrnEhbck4 inherited Windsor, Buffer, Stripe, Cal.com |
+| 1 | Customer-mail task has Gmail only | Lucca (switch Windsor + Buffer off), Claude (recreate, list_triggers) | PASS 2026-12-16 00:08: recreated as trig_01TLoc2ER7TaX73Hjx4cebPa with Gmail + Claude Code Remote + Claude Docs + Stripe/Cal.com (unauthenticated); no Windsor, no Buffer. Old task deleted. |
 | 2 | Posting task has only Windsor, Buffer, Claude Code Remote (+ Claude Docs, Stripe/Cal.com unauthenticated) | Claude | PASS (list_triggers 15.12.) |
 | 3 | Kill switch per platform tested | Claude | PASS: tests/test_plan_run.py, 17/17 (halt per platform, others continue, partial failure, uncertain, pilot wait, REVIEW block, disabled) |
 | 4 | First 14 positions clean preflight | Claude | PASS (0 BLOCKER, 0 REVIEW after OA-631 false positive cleared) |
