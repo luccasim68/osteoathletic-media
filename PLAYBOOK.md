@@ -166,3 +166,10 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Final reconciliation 2026-12-09 12:22 (dry run, fresh Instagram/TikTok/YouTube data, first 10 queue items): nothing already live on Instagram or TikTok; OA-512 already on YouTube (pilot) -> YouTube starts with the next item. TOPIC REPEAT lines (OA-512, 501, 516, 505) kept per Lucca. Duplicate groups are Lucca's own manual double posts.
 - TikTok pack 1 (TikTok Studio) is obsolete once the Buffer pilot passes. Do not schedule it in parallel.
 - Weekly check: trig_0175jDYrfS1N64S2o4A8DovX (Mon 10:13).
+
+## Posting gate (2026-12-15, ChatGPT final review)
+- Before publishing, every run executes `python3 tools/plan_run.py --json plan.json`. It may publish only where action == "post", only the item named there, once. Skip reasons: disabled, halted, recovery, pilot_wait, pause_day, empty, blocked.
+- An uncleared preflight REVIEW blocks a reel. Accepted findings are listed per reel in meta/review_ok.json (only after reading the caption).
+- TikTok via Buffer: after the first automated post, TikTok waits (pilot_wait) until Lucca confirms public + AI label visible + right account and posted.json gets verified_by_lucca true.
+- Tests: `python3 tests/test_plan_run.py` (no platform calls). Checklist: docs/GO_CHECKLIST_2026-12-15.md.
+- First 7 days after Go: no architecture changes, no new automations/accounts/formats; fix, document, measure. Day 7: reliability only, no winner formats.

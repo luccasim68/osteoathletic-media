@@ -1,0 +1,4 @@
+{
+ "note": "REVIEW findings from tools/preflight.py that Lucca/Claude checked and accepted for a specific reel. Format: {\"OA-NNN\": {\"codes\": [\"causal_wording\"], \"why\": \"...\", \"date\": \"YYYY-MM-DD\"}}. tools/plan_run.py blocks any reel with an uncleared REVIEW. Clear only after reading the caption.",
+ "OA-631": {"codes": ["source_without_n_or_design"], "why": "false positive: source line says 'Cochrane 2014 (10 RCTs ...)'", "date": "2026-12-15"}
+}

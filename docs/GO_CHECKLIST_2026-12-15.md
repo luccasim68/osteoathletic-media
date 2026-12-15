@@ -1,0 +1,22 @@
+# Go checklist (ChatGPT final review 2026-12-15)
+
+Decisions taken over: 77 REVIEW hints are cleared position by position before posting (enforced by tools/plan_run.py: an uncleared REVIEW blocks the reel; accepted ones go to meta/review_ok.json); OA-516 stays at pos 4 as TOPIC REPEAT; TikTok pilot runs live, one post only until Lucca verifies it; customer-mail task must be recreated with Gmail only; no architecture changes in the first 7 days; no winner formats on day 7.
+
+| # | Check | Owner | Status 2026-12-15 |
+|---|---|---|---|
+| 1 | Customer-mail task has Gmail only | Lucca (switch Windsor + Buffer off), Claude (recreate, list_triggers) | OPEN: trig_01AGDW1H3wh2FGaUrnEhbck4 inherited Windsor, Buffer, Stripe, Cal.com |
+| 2 | Posting task has only Windsor, Buffer, Claude Code Remote (+ Claude Docs, Stripe/Cal.com unauthenticated) | Claude | PASS (list_triggers 15.12.) |
+| 3 | Kill switch per platform tested | Claude | PASS: tests/test_plan_run.py, 17/17 (halt per platform, others continue, partial failure, uncertain, pilot wait, REVIEW block, disabled) |
+| 4 | First 14 positions clean preflight | Claude | PASS (0 BLOCKER, 0 REVIEW after OA-631 false positive cleared) |
+| 5 | OA-516 documented as TOPIC REPEAT | Claude | PASS (reconcile 09.12., weekly 14.12.) |
+| 6 | Manual posts reconciled with queue | Claude | at Go (fresh Windsor pull) |
+| 7 | TikTok channel id + AI label re-checked | Claude | PASS 10.12. (6b193b4d..., defaultToReminders false); recheck at Go |
+| 8 | reconcile right before start | Claude | at Go |
+| 9 | No accidental duplicates in first group | Claude | at Go + first 7 reports |
+| 10 | Lucca's Instagram drafts done | Lucca | OPEN |
+| 11 | Instagram reinstalled, account checked | Lucca | OPEN |
+| 12 | Lucca's final live check | Lucca | OPEN |
+| 13 | Explicit Go | Lucca | OPEN |
+
+Technical enforcement added 2026-12-15: tools/plan_run.py is the only source of "what may be posted tonight". The run publishes only where action == post, for exactly that item. Platforms are independent (status per platform in posted.json); a halted, uncertain or failed platform never makes another platform re-post.
+Limits that stay prompt-only: Windsor has no per-tool block for edit/delete; channel/account ids are pinned in platforms.json and checked after posting.
