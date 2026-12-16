@@ -20,3 +20,9 @@ Decisions taken over: 77 REVIEW hints are cleared position by position before po
 
 Technical enforcement added 2026-12-15: tools/plan_run.py is the only source of "what may be posted tonight". The run publishes only where action == post, for exactly that item. Platforms are independent (status per platform in posted.json); a halted, uncertain or failed platform never makes another platform re-post.
 Limits that stay prompt-only: Windsor has no per-tool block for edit/delete; channel/account ids are pinned in platforms.json and checked after posting.
+
+## Re-check 2026-12-16 ~12:00 Berlin (after Lucca reconnected Windsor + Buffer)
+- Windsor get_connectors: instagram 17841427056662315 (osteoathletic), tiktok_organic Osteoathletic, youtube 145937. OK.
+- Buffer get_channel 6b193b4d5ead0a865d6bc9f3: tiktok, not disconnected/locked, defaultToReminders false. delete_post/edit_post not offered (blocked). OK.
+- Buffer response now carries "credits": {"balance": 0} with a buy link (API credits). Unknown whether create_post needs credits; if it fails, the run halts TikTok only. Watch in the first run.
+- list_triggers: posting task (disabled) Windsor + Buffer + Claude Code Remote (+ Docs, Stripe/Cal.com unauthenticated); weekly check Windsor + Claude Code Remote; customer mail Gmail only. #2 and #7 PASS.
