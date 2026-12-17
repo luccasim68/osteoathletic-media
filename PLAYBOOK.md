@@ -158,6 +158,13 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Queue order is unchanged; posted.json is filled by the weekly reconcile (caption prefix match).
 - vidIQ answered 09.12.: TikTok publishing is not supported in vidIQ (research only), nothing can be confirmed. vidIQ route closed. TikTok stays on TikTok Studio scheduling until Lucca decides otherwise.
 
+## Go 2026-12-17 (current, replaces the withdrawn Go of 2026-12-09)
+- Lucca gave the explicit Go on 2026-12-17: automated posting starts on 2026-12-20 at 00:30 Berlin (Instagram + YouTube via Windsor, TikTok via Buffer). The daily task trig_01KQEkeA2S1PfFcYLBj2jjwc is ENABLED; the "DISABLED until Lucca says Go" line below is historical.
+- Schedule for now: CRON_TZ=Europe/Berlin 30 0 20-31 12 * (start guard, so nothing ran before the 20th). Switch it to 30 0 * * * after the first good run, before 2026-12-31, or posting stops on 1 January.
+- Lucca's manual posts of queue reels before the Go (OA-501 on Instagram and TikTok, OA-503 on TikTok) are handled by reconcile.py (exit 2 -> next item). From 2026-12-19 Lucca posts no queue reels by hand: Windsor data can be about 2 h old, so a late manual post could be missed by the duplicate check.
+- Windsor is on a 30-day trial that ends by about 2027-01-01; after it the free plan allows 1 data source (3 are needed). If Windsor calls fail with a plan or limit error: halt that platform and tell Lucca.
+- Buffer API credits showed balance 0 on 2026-12-17. If create_post is refused for credits: halt tiktok only.
+
 ## Launch 2026-12-09
 - Go by Lucca 2026-12-09 12:20, withdrawn 12:32 ("noch nicht heute, ich gebe das Go"): task is DISABLED until Lucca says Go. Daily task "osteoathletic Reel täglich posten (IG + YouTube + TikTok)" trig_01KQEkeA2S1PfFcYLBj2jjwc, CRON_TZ=Europe/Berlin 30 0 * * *, enabled. First run night 09./10.12.
 - Connectors on the task: Claude Code Remote, Windsor, Buffer (+ Claude Docs built-in, Stripe/Cal.com listed but not authenticated). Buffer limited by prompt to the TikTok channel and create/read tools.

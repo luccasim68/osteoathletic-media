@@ -16,7 +16,7 @@ Decisions taken over: 77 REVIEW hints are cleared position by position before po
 | 10 | Lucca's Instagram drafts done | Lucca | OPEN |
 | 11 | Instagram reinstalled, account checked | Lucca | OPEN |
 | 12 | Lucca's final live check | Lucca | OPEN |
-| 13 | Explicit Go | Lucca | OPEN |
+| 13 | Explicit Go | Lucca | PASS 2026-12-17: Go for 2026-12-20 00:30 Berlin; task enabled (cron 20-31 Dec as start guard) |
 
 Technical enforcement added 2026-12-15: tools/plan_run.py is the only source of "what may be posted tonight". The run publishes only where action == post, for exactly that item. Platforms are independent (status per platform in posted.json); a halted, uncertain or failed platform never makes another platform re-post.
 Limits that stay prompt-only: Windsor has no per-tool block for edit/delete; channel/account ids are pinned in platforms.json and checked after posting.
@@ -26,3 +26,11 @@ Limits that stay prompt-only: Windsor has no per-tool block for edit/delete; cha
 - Buffer get_channel 6b193b4d5ead0a865d6bc9f3: tiktok, not disconnected/locked, defaultToReminders false. delete_post/edit_post not offered (blocked). OK.
 - Buffer response now carries "credits": {"balance": 0} with a buy link (API credits). Unknown whether create_post needs credits; if it fails, the run halts TikTok only. Watch in the first run.
 - list_triggers: posting task (disabled) Windsor + Buffer + Claude Code Remote (+ Docs, Stripe/Cal.com unauthenticated); weekly check Windsor + Claude Code Remote; customer mail Gmail only. #2 and #7 PASS.
+
+## Pre-start check 2026-12-17 (Claude, read-only)
+- validate_queue: 220 items, 0 errors. preflight: 0 BLOCKER, 77 REVIEW (handled by plan_run + review_ok). tests/test_plan_run.py: ALL PASS.
+- Video URLs of queue pos 1-21 (and their tiktok_url files): HTTP 200.
+- Fresh Windsor pull + reconcile (dry run): OA-501 already live on Instagram and TikTok (manual), OA-503 live on TikTok (manual); exit 2 handled. Night 1 plan: Instagram OA-512, YouTube OA-501, TikTok OA-512.
+- 7-night simulation in a copy: the gate never picks an item twice per platform.
+- Buffer: channel 6b193b4d... connected, no scheduled/draft/error posts; API credits 0.
+- Open on Lucca's side: #10 Instagram drafts, #11 Instagram account check, #12 final live check; TikTok Studio must have no scheduled reels.
