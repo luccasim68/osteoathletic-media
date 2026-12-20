@@ -250,6 +250,76 @@
      "posted_utc": "2026-12-07T23:05:00Z",
      "url": "https://www.youtube.com/watch?v=7AWmx7haWvI",
      "verify": "Pilot passed 2026-12-08: Lucca confirmed public and correct. First seconds briefly soft = YouTube HD processing, not the file."
+    },
+    "instagram": {
+     "status": "publishing",
+     "started_utc": "2026-12-20T01:34:23Z"
+    }
+   }
+  },
+  {
+   "id": "OA-501",
+   "first_line": "🔗 Your foot and your lower back are physically connected. Here's what the research actually shows.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18109244345020507",
+     "posted_utc": "2026-12-17T08:56:23Z",
+     "note": "manual"
+    },
+    "tiktok": {
+     "status": "published",
+     "post_id": "7720032224640306454",
+     "posted_utc": "2026-12-16T22:28:03Z",
+     "note": "manual"
+    }
+   }
+  },
+  {
+   "id": "OA-503",
+   "first_line": "❌ Told your pelvis is crooked? Here's what the research says about leg length and hand checks.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18133555006882926",
+     "posted_utc": "2026-12-18T08:48:53Z",
+     "note": "manual"
+    },
+    "tiktok": {
+     "status": "published",
+     "post_id": "7720194643077532951",
+     "posted_utc": "2026-12-17T08:58:12Z",
+     "note": "manual"
+    }
+   }
+  },
+  {
+   "id": "OA-502",
+   "first_line": "🔗 Can rolling your foot help you touch your toes? We checked the study.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18119773253580586",
+     "posted_utc": "2026-12-19T12:12:55Z",
+     "note": "manual"
+    },
+    "tiktok": {
+     "status": "published",
+     "post_id": "7720955213980421398",
+     "posted_utc": "2026-12-19T10:09:42Z",
+     "note": "manual"
+    }
+   }
+  },
+  {
+   "id": "OA-504",
+   "first_line": "❌ Do weak glutes cause back pain? The link is real. The cause isn't proven.",
+   "platforms": {
+    "instagram": {
+     "status": "published",
+     "media_id": "18435863104151775",
+     "posted_utc": "2026-12-19T10:09:03Z",
+     "note": "manual"
     }
    }
   }
