@@ -255,8 +255,9 @@
      "status": "published",
      "started_utc": "2026-12-20T01:34:23Z",
      "media_id": "17995084878119991",
-     "posted_utc": "2026-12-20T01:41:35Z",
-     "via": "windsor"
+     "posted_utc": "2026-12-20T01:37:50Z",
+     "via": "windsor",
+     "url": "https://www.instagram.com/reel/DhJvR5-J3Ny/"
     }
    }
   },
@@ -277,8 +278,12 @@
      "note": "manual"
     },
     "youtube": {
-     "status": "publishing",
-     "started_utc": "2026-12-20T01:42:29Z"
+     "status": "published",
+     "started_utc": "2026-12-20T01:42:29Z",
+     "post_id": "8h7qfXKjmIU",
+     "posted_utc": "2026-12-20T01:49:09Z",
+     "url": "https://www.youtube.com/watch?v=8h7qfXKjmIU",
+     "via": "windsor"
     }
    }
   },
