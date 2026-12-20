@@ -372,6 +372,11 @@
      "posted_utc": "2026-12-20T23:36:51Z",
      "url": "https://www.youtube.com/watch?v=B5m_QGF1bG4",
      "privacy": "public"
+    },
+    "tiktok": {
+     "status": "publishing",
+     "started_utc": "2026-12-20T23:37:01Z",
+     "via": "buffer"
     }
    }
   }
