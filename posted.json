@@ -374,9 +374,13 @@
      "privacy": "public"
     },
     "tiktok": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-20T23:37:01Z",
-     "via": "buffer"
+     "via": "buffer",
+     "post_id": "7721534436918955303",
+     "buffer_post_id": "6b2866a9544619e160476041",
+     "posted_utc": "2026-12-20T23:38:57Z",
+     "url": "https://tiktok.com/@osteoathletic/video/7721534436918955303"
     }
    }
   }
