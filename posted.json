@@ -260,9 +260,13 @@
      "url": "https://www.instagram.com/reel/DhJvR5-J3Ny/"
     },
     "tiktok": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-20T01:49:11Z",
-     "via": "buffer"
+     "via": "buffer",
+     "post_id": "7721197347044134183",
+     "buffer_post_id": "6b273425c7a6e541bd022618",
+     "posted_utc": "2026-12-20T01:51:08Z",
+     "url": "https://tiktok.com/@osteoathletic/video/7721197347044134183"
     }
    }
   },
@@ -286,7 +290,7 @@
      "status": "published",
      "started_utc": "2026-12-20T01:42:29Z",
      "post_id": "8h7qfXKjmIU",
-     "posted_utc": "2026-12-20T01:49:09Z",
+     "posted_utc": "2026-12-20T01:48:57Z",
      "url": "https://www.youtube.com/watch?v=8h7qfXKjmIU",
      "via": "windsor"
     }
