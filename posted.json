@@ -252,8 +252,11 @@
      "verify": "Pilot passed 2026-12-08: Lucca confirmed public and correct. First seconds briefly soft = YouTube HD processing, not the file."
     },
     "instagram": {
-     "status": "publishing",
-     "started_utc": "2026-12-20T01:34:23Z"
+     "status": "published",
+     "started_utc": "2026-12-20T01:34:23Z",
+     "media_id": "17995084878119991",
+     "posted_utc": "2026-12-20T01:41:35Z",
+     "via": "windsor"
     }
    }
   },
