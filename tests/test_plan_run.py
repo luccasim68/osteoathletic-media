@@ -8,7 +8,20 @@ posted.json there, and checks what plan_run would allow. Run:
 import json, os, shutil, subprocess, sys, tempfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FILES = ["queue.json", "posted.json", "platforms.json", "halt.json", "meta/reels.json"]
+FILES = ["queue.json", "posted.json", "platforms.json", "halt.json", "meta/reels.json", "meta/review_ok.json"]
+
+
+def clean_state(d):
+    """Start every scenario without live halts, open publishes or a pending TikTok pilot (temp copy only)."""
+    edit(d, "halt.json", lambda h: h.update({"halted": {}}))
+    def f(data):
+        for e in data["posted"]:
+            for p, v in e["platforms"].items():
+                if v.get("status") in ("publishing", "uncertain"):
+                    v["status"] = "published"
+                if p == "tiktok" and v.get("via") == "buffer":
+                    v["verified_by_lucca"] = True
+    edit(d, "posted.json", f)
 
 
 def run(mutate):
@@ -16,6 +29,7 @@ def run(mutate):
     os.makedirs(os.path.join(d, "meta"))
     for f in FILES:
         shutil.copy(os.path.join(REPO, f), os.path.join(d, f))
+    clean_state(d)
     mutate(d)
     out = os.path.join(d, "plan.json")
     subprocess.run([sys.executable, os.path.join(REPO, "tools/plan_run.py"), "--json", out],

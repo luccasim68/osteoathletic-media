@@ -160,7 +160,7 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 
 ## Go 2026-12-17 (current, replaces the withdrawn Go of 2026-12-09)
 - Lucca gave the explicit Go on 2026-12-17: automated posting starts on 2026-12-20 at 00:30 Berlin (Instagram + YouTube via Windsor, TikTok via Buffer). The daily task trig_01KQEkeA2S1PfFcYLBj2jjwc is ENABLED; the "DISABLED until Lucca says Go" line below is historical.
-- Schedule for now: CRON_TZ=Europe/Berlin 30 0 20-31 12 * (start guard, so nothing ran before the 20th). Switch it to 30 0 * * * after the first good run, before 2026-12-31, or posting stops on 1 January.
+- Schedule: CRON_TZ=Europe/Berlin 30 0 * * * (daily, no end date; switched 2026-12-20 after the first good run, Lucca's OK).
 - Lucca's manual posts of queue reels before the Go (OA-501 on Instagram and TikTok, OA-503 on TikTok) are handled by reconcile.py (exit 2 -> next item). From 2026-12-19 Lucca posts no queue reels by hand: Windsor data can be about 2 h old, so a late manual post could be missed by the duplicate check.
 - Windsor is on a 30-day trial that ends by about 2027-01-01; after it the free plan allows 1 data source (3 are needed). If Windsor calls fail with a plan or limit error: halt that platform and tell Lucca.
 - Buffer API credits showed balance 0 on 2026-12-17. If create_post is refused for credits: halt tiktok only.
