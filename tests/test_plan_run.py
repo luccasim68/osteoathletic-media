@@ -96,10 +96,22 @@ r = run(lambda d: edit(d, "posted.json", lambda data: entry(data, "OA-501")["pla
 expect("uncertain instagram: instagram blocked (recovery)", r["instagram"]["reason"] == "recovery", r)
 expect("uncertain instagram: youtube/tiktok still post", r["youtube"]["action"] == "post" and r["tiktok"]["action"] == "post", r)
 
-# 6 TikTok pilot: one unverified buffer post blocks further TikTok posts
-r = run(lambda d: edit(d, "posted.json", lambda data: entry(data, "OA-512")["platforms"].update(
-    {"tiktok": {"status": "published", "via": "buffer", "post_id": "b1"}})))
+# 6 TikTok pilot: the first automated buffer post blocks further TikTok posts until Lucca verifies it
+def only_pilot(data, verified):
+    for e in data["posted"]:
+        t = e["platforms"].get("tiktok")
+        if t and t.get("via") == "buffer":
+            e["platforms"].pop("tiktok")
+    entry(data, "OA-512")["platforms"]["tiktok"] = dict({"status": "published", "via": "buffer", "post_id": "b1"}, **verified)
+r = run(lambda d: edit(d, "posted.json", lambda data: only_pilot(data, {})))
 expect("pilot: second tiktok waits for Lucca", r["tiktok"]["reason"] == "pilot_wait", r)
+# 6b after a verified pilot, a later unverified buffer post does not block
+def later(data):
+    only_pilot(data, {"verified_by_lucca": True})
+    nxt = next(e for e in data["posted"] if e["id"] != "OA-512")
+    nxt["platforms"]["tiktok"] = {"status": "published", "via": "buffer", "post_id": "b2"}
+r = run(lambda d: edit(d, "posted.json", later))
+expect("pilot verified: later unverified tiktok post does not block", r["tiktok"]["action"] == "post", r)
 r = run(lambda d: edit(d, "posted.json", lambda data: entry(data, "OA-512")["platforms"].update(
     {"tiktok": {"status": "published", "via": "buffer", "post_id": "b1", "verified_by_lucca": True}})))
 expect("pilot verified: tiktok posts next item", r["tiktok"]["action"] == "post" and r["tiktok"]["item"] != "OA-512", r)

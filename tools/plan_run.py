@@ -8,7 +8,7 @@ Rules (in order, per platform instagram, youtube, tiktok):
   disabled      platforms.json <p>.enabled is not true (tiktok: also automation_allowed)
   halted        halt.json halted has an entry for <p>            (kill switch)
   recovery      posted.json has a "publishing" or "uncertain" entry for <p>
-  pilot_wait    tiktok via buffer: an automated tiktok post exists without verified_by_lucca true
+  pilot_wait    tiktok via buffer: automated tiktok posts exist, none has verified_by_lucca true
   pause_day     every_n_days N > 1 and last post < N*24-4 h ago
   empty         no queue item left that is not yet published/publishing/uncertain/failed on <p>
   blocked       the next item has a preflight BLOCKER, or a REVIEW not cleared in meta/review_ok.json
@@ -64,11 +64,13 @@ def plan(now):
             out[p] = {"action": "skip", "reason": "recovery", "detail": open_}
             continue
         if p == "tiktok" and cfg.get("via") == "buffer":
-            pend = [e["id"] for e in posted
-                    if e.get("platforms", {}).get("tiktok", {}).get("via") == "buffer"
-                    and e["platforms"]["tiktok"].get("status") == "published"
-                    and e["platforms"]["tiktok"].get("verified_by_lucca") is not True]
-            if pend:
+            # Only the first automated TikTok post is a pilot: once Lucca has verified
+            # one Buffer post, later posts do not wait (PLAYBOOK: "first automated TikTok post").
+            buf = [e for e in posted
+                   if e.get("platforms", {}).get("tiktok", {}).get("via") == "buffer"
+                   and e["platforms"]["tiktok"].get("status") == "published"]
+            pend = [e["id"] for e in buf if e["platforms"]["tiktok"].get("verified_by_lucca") is not True]
+            if pend and not any(e["platforms"]["tiktok"].get("verified_by_lucca") is True for e in buf):
                 out[p] = {"action": "skip", "reason": "pilot_wait", "detail": pend}
                 continue
         n = int(cfg.get("every_n_days") or 1)
