@@ -20,7 +20,8 @@
    "decision": null,
    "follow_up": "If moving wins by >= 5 points median hold: all future reels moving; test a stronger opener (kinetic text, before/after) next.",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
-   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
+   "weekly_2026-12-21": "2026-12-21: started 2026-12-20 (first automated post). Automated in window: OA-512 IG static_cover (1.5 d), OA-631 IG static_cover (0.6 d). 0 matured per arm (moving 0, static 0). Manual posts of window reels OA-501, OA-502, OA-503, OA-504 (IG+TT, 2026-12-16..20) are outside the window and excluded. No result."
   },
   {
    "id": "E02",
@@ -78,7 +79,8 @@
    "decision": null,
    "follow_up": "No pillar is declared winner after 7 reels; a strategy change needs the pattern in 3+ comparable reels, a major change needs a second 28-day round.",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
-   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
+   "weekly_2026-12-21": "2026-12-21: 0 matured automated reels per pillar (OA-512 body_tests, OA-631 pain_treatment_truths, both < 7 d on IG). Manual OA-501..504 excluded. No result."
   },
   {
    "id": "E05",
@@ -154,7 +156,8 @@
    "schedule_plan": "Applied 2026-12-06: 14 reels in one block, pos 60-73 (after the 2026-12-07 removals), pairs adjacent, order A-B | B-A | A-B | B-A | A-B | B-A | A-B (A = illustrated, B = footage): 582/633, 611/593, 590/579, 701/655, 577/554, 538/615, 723/542. Footage arm = real clip 0-2.0 s with the reel's headline band on top, 0.2 s crossfade into the unchanged reel; voice, captions and length identical to the original. Pair-wise analysis only.",
    "status": "ready (all 14 variants rendered 2026-12-06)",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
-   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
+   "weekly_2026-12-21": "2026-12-21: not reached (pos 61-74). 0 per arm."
   },
   {
    "id": "E09",
@@ -177,7 +180,8 @@
    "decision": null,
    "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading.",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
-   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result."
+   "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
+   "weekly_2026-12-21": "2026-12-21: not reached (pos 29-60). 0 per arm."
   },
   {
    "id": "E10",
@@ -190,7 +194,7 @@
   {
    "id": "E11",
    "name": "TikTok opening: immediate motion + one short line",
-   "status": "prepared 2026-12-07, not started (TikTok publishing disabled)",
+   "status": "running since 2026-12-20 (TikTok via Buffer); 0 matured per arm",
    "platform": "tiktok only",
    "hypothesis": "On TikTok, a first 1.5 s with visible motion and one large 3-word line keeps more viewers past the first seconds than the static illustrated cover frame.",
    "control": "7 reels with E01 static_cover opener, original file (OA-514, OA-505, OA-506, OA-631, OA-649, OA-520, OA-618)",
@@ -202,7 +206,8 @@
    "confounders": "Not a pure motion test: the variant adds motion AND a large text line; day/time of posting; duplicates (never count a duplicate as a sample); manual vs automated posting",
    "log_fields": "per post: reel id, arm, line, first-frame treatment, tiktok post id, publish date (posted.json platforms.tiktok)",
    "instagram": "Instagram and YouTube always get the original file; E01/E04 are analysed on Instagram only",
-   "weekly_2026-12-14": "0 E11 reels on TikTok (no tiktok_url file posted; posting task disabled). 0/0 matured per arm. Not started, no result."
+   "weekly_2026-12-14": "0 E11 reels on TikTok (no tiktok_url file posted; posting task disabled). 0/0 matured per arm. Not started, no result.",
+   "weekly_2026-12-21": "2026-12-21: started on TikTok via Buffer. tt_variant: OA-512 (tt file, 7721197347044134183, 1.5 d, 7.8 % watch/duration). tt_control: OA-631 (original file, 7721534436918955303, 0.6 d, 9.6 %). Both too young, 0 matured per arm. OA-501 (tt_variant) went live on TikTok manually 2026-12-16, excluded. No result."
   }
  ]
 }
