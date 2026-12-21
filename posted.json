@@ -397,9 +397,13 @@
      "url": "https://www.instagram.com/reel/DhOrVI6xB-w/"
     },
     "youtube": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-21T23:39:37Z",
-     "via": "windsor"
+     "via": "windsor",
+     "post_id": "hOi3p6S2R64",
+     "posted_utc": "2026-12-21T23:39:57Z",
+     "url": "https://www.youtube.com/watch?v=hOi3p6S2R64",
+     "privacy": "public"
     }
    }
   }
