@@ -8,6 +8,8 @@ posted.json there, and checks what plan_run would allow. Run:
 import json, os, shutil, subprocess, sys, tempfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "tools"))
+import preflight  # noqa: E402
 FILES = ["queue.json", "posted.json", "platforms.json", "halt.json", "meta/reels.json", "meta/review_ok.json"]
 
 
@@ -22,6 +24,19 @@ def clean_state(d):
                 if p == "tiktok" and v.get("via") == "buffer":
                     v["verified_by_lucca"] = True
     edit(d, "posted.json", f)
+    # Content review is Lucca's call, not what these tests check: in the temp copy, treat every
+    # open REVIEW finding as cleared so a queue item waiting for review cannot fail the gate tests.
+    # The real meta/review_ok.json is never touched; scenario 7 tests the REVIEW block itself.
+    q = json.load(open(os.path.join(d, "queue.json")))["items"]
+    platforms = json.load(open(os.path.join(d, "platforms.json")))
+    meta = {r["id"]: r for r in json.load(open(os.path.join(d, "meta/reels.json"))).get("reels", [])}
+    def g(ok):
+        for it in q:
+            codes = [x["code"] for x in preflight.check(it, meta.get(it["id"], {}), platforms, False) if x["level"] == "REVIEW"]
+            if codes:
+                e = ok.setdefault(it["id"], {})
+                e["codes"] = sorted(set(e.get("codes", [])) | set(codes))
+    edit(d, "meta/review_ok.json", g)
 
 
 def run(mutate):
@@ -124,6 +139,7 @@ def review(d):
         it = next(i for i in q["items"] if i["id"] == ig_next)
         it["caption"] = it["caption"] + "\nThis causes pain."
     edit(d, "queue.json", f)
+    edit(d, "meta/review_ok.json", lambda ok: ok.pop(ig_next, None))
 r = run(review)
 expect("review: unreviewed REVIEW blocks posting",
        r["instagram"].get("reason") == "blocked" and r["instagram"].get("item") == ig_next, r)
