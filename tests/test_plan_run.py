@@ -117,10 +117,16 @@ r = run(lambda d: edit(d, "posted.json", lambda data: entry(data, "OA-512")["pla
 expect("pilot verified: tiktok posts next item", r["tiktok"]["action"] == "post" and r["tiktok"]["item"] != "OA-512", r)
 
 # 7 REVIEW finding blocks the item until cleared
+# Target the item plan_run would post next on Instagram (state-independent, not items[0]).
+ig_next = run(lambda d: None)["instagram"].get("item")
 def review(d):
-    edit(d, "queue.json", lambda q: q["items"][0].update({"caption": q["items"][0]["caption"] + "\nThis causes pain."}))
+    def f(q):
+        it = next(i for i in q["items"] if i["id"] == ig_next)
+        it["caption"] = it["caption"] + "\nThis causes pain."
+    edit(d, "queue.json", f)
 r = run(review)
-expect("review: unreviewed REVIEW blocks posting", r["instagram"]["reason"] == "blocked", r)
+expect("review: unreviewed REVIEW blocks posting",
+       r["instagram"].get("reason") == "blocked" and r["instagram"].get("item") == ig_next, r)
 
 # 8 disabled platform
 r = run(lambda d: edit(d, "platforms.json", lambda p: p["tiktok"].update({"automation_allowed": False})))
