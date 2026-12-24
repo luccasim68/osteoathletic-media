@@ -500,10 +500,13 @@
      "url": "https://www.instagram.com/reel/DhWZs4Xtk-N/"
     },
     "tiktok": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-24T23:40:13Z",
      "via": "buffer",
-     "buffer_post_id": "6b2dad6a7d6a8c0c22a0cd63"
+     "buffer_post_id": "6b2dad6a7d6a8c0c22a0cd63",
+     "post_id": "7723019655832554791",
+     "posted_utc": "2026-12-24T23:42:09Z",
+     "url": "https://tiktok.com/@osteoathletic/video/7723019655832554791"
     }
    }
   }
