@@ -479,9 +479,11 @@
      "url": "https://tiktok.com/@osteoathletic/video/7722843577390304545"
     },
     "youtube": {
-     "status": "publishing",
+     "status": "failed",
      "started_utc": "2026-12-24T23:39:41Z",
-     "via": "windsor"
+     "via": "windsor",
+     "error": "Windsor: daily YouTube upload limit for this team reached (1 upload/day on current plan, 0 remaining; resets at midnight Pacific Time). Upload refused, nothing published.",
+     "failed_utc": "2026-12-24T23:40:30Z"
     }
    }
   },
