@@ -333,8 +333,13 @@
      "note": "manual"
     },
     "youtube": {
-     "status": "publishing",
-     "started_utc": "2026-12-24T12:16:12Z"
+     "status": "published",
+     "started_utc": "2026-12-24T12:16:12Z",
+     "via": "windsor",
+     "post_id": "ifx2Ww7RilM",
+     "posted_utc": "2026-12-24T12:16:39Z",
+     "url": "https://www.youtube.com/watch?v=ifx2Ww7RilM",
+     "privacy": "public"
     }
    }
   },
