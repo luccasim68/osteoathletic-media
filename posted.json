@@ -498,6 +498,11 @@
      "media_id": "18133340081487864",
      "posted_utc": "2026-12-24T23:39:15Z",
      "url": "https://www.instagram.com/reel/DhWZs4Xtk-N/"
+    },
+    "tiktok": {
+     "status": "publishing",
+     "started_utc": "2026-12-24T23:40:13Z",
+     "via": "buffer"
     }
    }
   }
