@@ -477,15 +477,18 @@
      "buffer_post_id": "6b2d0d44f4651c6202f7bcec",
      "posted_utc": "2026-12-24T12:18:51Z",
      "url": "https://tiktok.com/@osteoathletic/video/7722843577390304545"
-    },
-    "youtube": {
+    }
+   },
+   "youtube_failed_attempts": [
+    {
      "status": "failed",
      "started_utc": "2026-12-24T23:39:41Z",
      "via": "windsor",
      "error": "Windsor: daily YouTube upload limit for this team reached (1 upload/day on current plan, 0 remaining; resets at midnight Pacific Time). Upload refused, nothing published.",
      "failed_utc": "2026-12-24T23:40:30Z"
     }
-   }
+   ],
+   "youtube_reopened": "2026-12-25 by Lucca after Windsor daily-limit failure; nothing was uploaded."
   },
   {
    "id": "OA-517",

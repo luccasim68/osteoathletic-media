@@ -1,9 +1,4 @@
 {
  "note": "Set by the posting run when a platform must stop (duplicate, non-public, wrong account, missing post id, reconciliation failure, connector/permission error, uncertain publish). Only Lucca clears an entry.",
- "halted": {
-  "youtube": {
-   "reason": "failed publish OA-634: Windsor daily YouTube upload limit (1/day, resets midnight Pacific); previous upload OA-502 at 2026-12-24T12:16Z fell on the same Pacific day",
-   "since": "2026-12-24T23:40:30Z"
-  }
- }
+ "halted": {}
 }
