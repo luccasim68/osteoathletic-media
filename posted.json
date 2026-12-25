@@ -537,7 +537,8 @@
     "tiktok": {
      "status": "publishing",
      "started_utc": "2026-12-25T23:37:21Z",
-     "via": "buffer"
+     "via": "buffer",
+     "buffer_post_id": "6b2efe3f3b7750b7eac09b62"
     }
    }
   }
