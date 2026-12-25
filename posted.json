@@ -518,9 +518,12 @@
    "first_line": "🚶 Do you need 10,000 steps a day? For adults 60+, the benefit leveled off at about 6,000-8,000.",
    "platforms": {
     "instagram": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-25T23:34:54Z",
-     "via": "windsor"
+     "via": "windsor",
+     "media_id": "18142888570654562",
+     "posted_utc": "2026-12-25T23:36:12Z",
+     "url": "https://www.instagram.com/reel/DhY-IZcK_j4/"
     }
    }
   }
