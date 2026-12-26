@@ -550,9 +550,12 @@
    "first_line": "🔗 Want a looser neck? Stretch your legs. A randomized trial tested it.",
    "platforms": {
     "instagram": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-26T23:34:58Z",
-     "via": "windsor"
+     "via": "windsor",
+     "media_id": "18124187317791052",
+     "posted_utc": "2026-12-26T23:35:43Z",
+     "url": "https://www.instagram.com/reel/Dhbi5_ruY_s/"
     }
    }
   }
