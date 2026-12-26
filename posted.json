@@ -565,6 +565,11 @@
      "media_id": "18124187317791052",
      "posted_utc": "2026-12-26T23:35:43Z",
      "url": "https://www.instagram.com/reel/Dhbi5_ruY_s/"
+    },
+    "tiktok": {
+     "status": "publishing",
+     "started_utc": "2026-12-26T23:36:42Z",
+     "via": "buffer"
     }
    }
   }
