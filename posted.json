@@ -588,6 +588,11 @@
      "media_id": "17880325926594843",
      "posted_utc": "2026-12-27T23:38:47Z",
      "url": "https://www.instagram.com/reel/DheID7-Bivk/"
+    },
+    "tiktok": {
+     "status": "publishing",
+     "started_utc": "2026-12-27T23:39:18Z",
+     "via": "buffer"
     }
    }
   }
