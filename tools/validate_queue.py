@@ -60,7 +60,9 @@ def main():
         if it['id'] in posted:
             st = posted[it['id']].get('platforms', {})
             if enabled and all(st.get(k, {}).get('status') == 'published' for k in enabled):
-                errs.append(f'{tag}: published on all enabled platforms, remove from queue')
+                # Mid-run commits of the posting task have this state for a few minutes;
+                # CI runs on every push, so there it is only a warning (--ci).
+                (warns if '--ci' in sys.argv else errs).append(f'{tag}: published on all enabled platforms, remove from queue')
         for w in lint_hook(first): warns.append(f'{tag}: {w}')
     for e in errs: print('ERROR', e)
     for w in warns[:40]: print('WARN ', w)

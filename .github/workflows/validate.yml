@@ -4,6 +4,9 @@ on:
     paths: ['queue.json', 'posted.json', 'platforms.json', 'meta/**', 'tools/**', 'v/**', '.github/**']
   pull_request:
   workflow_dispatch:
+concurrency:
+  group: validate-queue-${{ github.ref }}
+  cancel-in-progress: true   # the nightly run pushes several commits in a row; only the last one counts
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -23,7 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Validate queue (schema, dupes, hashtags, dashes, files, already posted)
-        run: python3 tools/validate_queue.py
+        run: python3 tools/validate_queue.py --ci
       - name: Preflight quality gate (report only, never blocks)
         continue-on-error: true
         run: python3 tools/preflight.py
