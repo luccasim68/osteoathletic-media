@@ -21,7 +21,8 @@
    "follow_up": "If moving wins by >= 5 points median hold: all future reels moving; test a stronger opener (kinetic text, before/after) next.",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
    "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
-   "weekly_2026-12-21": "2026-12-21: started 2026-12-20 (first automated post). Automated in window: OA-512 IG static_cover (1.5 d), OA-631 IG static_cover (0.6 d). 0 matured per arm (moving 0, static 0). Manual posts of window reels OA-501, OA-502, OA-503, OA-504 (IG+TT, 2026-12-16..20) are outside the window and excluded. No result."
+   "weekly_2026-12-21": "2026-12-21: started 2026-12-20 (first automated post). Automated in window: OA-512 IG static_cover (1.5 d), OA-631 IG static_cover (0.6 d). 0 matured per arm (moving 0, static 0). Manual posts of window reels OA-501, OA-502, OA-503, OA-504 (IG+TT, 2026-12-16..20) are outside the window and excluded. No result.",
+   "weekly_2026-12-28": "2026-12-28: IG automated in window: OA-512, OA-631, OA-516, OA-505 (static_cover); OA-513, OA-634, OA-517, OA-528, OA-621 (moving_pushin). Matured (>= 7 d): static 2 (OA-512 hold 44 %, OA-631 22 %), moving 0. Young: static OA-516 26 %, OA-505 36 %; moving OA-513 39 %, OA-634 25 %, OA-517 43 %, OA-528 34 %, OA-621 35 %. Manual OA-501..504 excluded. Below 7 matured per arm: no result."
   },
   {
    "id": "E02",
@@ -80,7 +81,8 @@
    "follow_up": "No pillar is declared winner after 7 reels; a strategy change needs the pattern in 3+ comparable reels, a major change needs a second 28-day round.",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
    "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
-   "weekly_2026-12-21": "2026-12-21: 0 matured automated reels per pillar (OA-512 body_tests, OA-631 pain_treatment_truths, both < 7 d on IG). Manual OA-501..504 excluded. No result."
+   "weekly_2026-12-21": "2026-12-21: 0 matured automated reels per pillar (OA-512 body_tests, OA-631 pain_treatment_truths, both < 7 d on IG). Manual OA-501..504 excluded. No result.",
+   "weekly_2026-12-28": "2026-12-28: matured automated per pillar on IG: body_tests 1 (OA-512), pain_treatment_truths 1 (OA-631), body_connections 0, strength_bones_longevity 0. 7 more automated reels young. Manual OA-501..504 excluded. No result."
   },
   {
    "id": "E05",
@@ -157,7 +159,8 @@
    "status": "ready (all 14 variants rendered 2026-12-06)",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
    "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
-   "weekly_2026-12-21": "2026-12-21: not reached (pos 61-74). 0 per arm."
+   "weekly_2026-12-21": "2026-12-21: not reached (pos 61-74). 0 per arm.",
+   "weekly_2026-12-28": "2026-12-28: not reached (pos 61-74). 0 per arm."
   },
   {
    "id": "E09",
@@ -181,7 +184,8 @@
    "note": "Proposed by ChatGPT review 2026-12-03. Min age 3 d before reading.",
    "weekly_2026-12-07": "0 matured automated posts per arm (no automated post yet; manual posts outside the window excluded). Not started, no result.",
    "weekly_2026-12-14": "0 matured automated posts per arm (posting task disabled since 2026-12-09 12:32, Go withdrawn; 0 automated runs). All posts this week manual, outside the window, excluded. Not started, no result.",
-   "weekly_2026-12-21": "2026-12-21: not reached (pos 29-60). 0 per arm."
+   "weekly_2026-12-21": "2026-12-21: not reached (pos 29-60). 0 per arm.",
+   "weekly_2026-12-28": "2026-12-28: not reached (pos 29-60). OA-504 (two_asks) went live outside the automation on IG 2026-12-19 and TT 2026-12-20: excluded. 0 per arm."
   },
   {
    "id": "E10",
@@ -207,7 +211,8 @@
    "log_fields": "per post: reel id, arm, line, first-frame treatment, tiktok post id, publish date (posted.json platforms.tiktok)",
    "instagram": "Instagram and YouTube always get the original file; E01/E04 are analysed on Instagram only",
    "weekly_2026-12-14": "0 E11 reels on TikTok (no tiktok_url file posted; posting task disabled). 0/0 matured per arm. Not started, no result.",
-   "weekly_2026-12-21": "2026-12-21: started on TikTok via Buffer. tt_variant: OA-512 (tt file, 7721197347044134183, 1.5 d, 7.8 % watch/duration). tt_control: OA-631 (original file, 7721534436918955303, 0.6 d, 9.6 %). Both too young, 0 matured per arm. OA-501 (tt_variant) went live on TikTok manually 2026-12-16, excluded. No result."
+   "weekly_2026-12-21": "2026-12-21: started on TikTok via Buffer. tt_variant: OA-512 (tt file, 7721197347044134183, 1.5 d, 7.8 % watch/duration). tt_control: OA-631 (original file, 7721534436918955303, 0.6 d, 9.6 %). Both too young, 0 matured per arm. OA-501 (tt_variant) went live on TikTok manually 2026-12-16, excluded. No result.",
+   "weekly_2026-12-28": "2026-12-28: TikTok via Buffer. tt_variant: OA-512 matured 7.8 % watch/duration (full-watch 1.1 %), OA-516 young 9.9 %. tt_control: OA-631 matured 9.5 % (2.3 %), OA-505 young 7.2 %. OA-501 (tt_variant, outside the automation) excluded. 1/1 matured per arm, no result."
   }
  ]
 }
