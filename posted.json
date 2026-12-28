@@ -553,9 +553,13 @@
      "url": "https://tiktok.com/@osteoathletic/video/7723390010526829857"
     },
     "youtube": {
-     "status": "publishing",
+     "status": "published",
      "via": "windsor",
-     "started_utc": "2026-12-28T23:40:14Z"
+     "started_utc": "2026-12-28T23:40:14Z",
+     "post_id": "UsiBQhThAVQ",
+     "posted_utc": "2026-12-28T23:40:35Z",
+     "url": "https://www.youtube.com/watch?v=UsiBQhThAVQ",
+     "privacy": "public"
     }
    }
   },
