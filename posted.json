@@ -620,6 +620,11 @@
      "media_id": "18004328403024545",
      "posted_utc": "2026-12-28T23:39:42Z",
      "url": "https://www.instagram.com/reel/Dhgs7m0HjaA/"
+    },
+    "tiktok": {
+     "status": "publishing",
+     "via": "buffer",
+     "started_utc": "2026-12-28T23:40:43Z"
     }
    }
   }
