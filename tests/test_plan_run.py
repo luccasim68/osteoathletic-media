@@ -131,7 +131,7 @@ r = run(lambda d: edit(d, "posted.json", lambda data: entry(data, "OA-512")["pla
     {"tiktok": {"status": "published", "via": "buffer", "post_id": "b1", "verified_by_lucca": True}})))
 expect("pilot verified: tiktok posts next item", r["tiktok"]["action"] == "post" and r["tiktok"]["item"] != "OA-512", r)
 
-# 7 REVIEW finding blocks the item until cleared
+# 7 REVIEW finding keeps the item off every platform until cleared; the next clean item is posted instead
 # Target the item plan_run would post next on Instagram (state-independent, not items[0]).
 ig_next = run(lambda d: None)["instagram"].get("item")
 def review(d):
@@ -141,8 +141,20 @@ def review(d):
     edit(d, "queue.json", f)
     edit(d, "meta/review_ok.json", lambda ok: ok.pop(ig_next, None))
 r = run(review)
-expect("review: unreviewed REVIEW blocks posting",
-       r["instagram"].get("reason") == "blocked" and r["instagram"].get("item") == ig_next, r)
+expect("review: unreviewed REVIEW item is never posted",
+       all(r[p].get("action") != "post" or r[p]["item"] != ig_next for p in r), r)
+expect("review: next clean item is posted, blocked one is listed",
+       r["instagram"]["action"] == "post" and ig_next in [x["item"] for x in r["instagram"]["passed_over"]], r)
+# 7b nothing clean left -> skip, nothing is posted
+def review_all(d):
+    def f(q):
+        for it in q["items"]:
+            it["caption"] += "\nThis causes pain."
+    edit(d, "queue.json", f)
+    edit(d, "meta/review_ok.json", lambda ok: [ok.pop(k) for k in list(ok) if k != "note"])
+r = run(review_all)
+expect("review: all items open -> blocked, nothing posted",
+       all(r[p]["action"] == "skip" and r[p]["reason"] == "blocked" for p in r), r)
 
 # 8 disabled platform
 r = run(lambda d: edit(d, "platforms.json", lambda p: p["tiktok"].update({"automation_allowed": False})))

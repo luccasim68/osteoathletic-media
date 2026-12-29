@@ -3,7 +3,21 @@
  "instagram": {
   "enabled": true,
   "via": "windsor",
-  "account_id": "17841427056662315"
+  "account_id": "17841427056662315",
+  "buffer_fallback": {
+   "channel_rule": "Exactly one Buffer channel with service instagram named osteoathletic, automatic publishing, not disconnected/locked. Otherwise no fallback.",
+   "create_post": {
+    "schedulingType": "automatic",
+    "mode": "shareNow",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "text": "item.caption"
+  }
  },
  "tiktok": {
   "enabled": true,
@@ -51,7 +65,24 @@
   "note": "Windsor upload_video (public URL, max 100 MB, 100 uploads/day). Channel \"Osteoathletic\" connected 2026-12-02, Windsor account id 145937.",
   "every_n_days": 1,
   "cadence_note": "Lucca 2026-12-08 09:14: YouTube daily like Instagram and TikTok (queue ~7 months; pausing in between is fine).",
-  "go": "Lucca Go 2026-12-09 12:20 (daily, Windsor)."
+  "go": "Lucca Go 2026-12-09 12:20 (daily, Windsor).",
+  "buffer_fallback": {
+   "channel_rule": "Exactly one Buffer channel with service youtube named osteoathletic (case-insensitive), automatic publishing, not disconnected/locked. Otherwise no fallback.",
+   "create_post": {
+    "schedulingType": "automatic",
+    "mode": "shareNow",
+    "metadata": {
+     "youtube": {
+      "type": "short",
+      "title": "item.yt_title",
+      "categoryId": "27",
+      "privacy": "public",
+      "madeForKids": false
+     }
+    }
+   },
+   "text": "item.yt_description"
+  }
  },
  "keyword_cta": {
   "enabled": false,

@@ -164,7 +164,10 @@ def main():
                 posted.append(e); byid[rid] = e
             slot = e["platforms"].get(pf)
             rec = {"post_id": str(pid), "posted_utc": src["posted_utc"]}
-            if slot and slot.get("status") == "published":
+            if slot and slot.get("status") == "published" and slot.get("via") == "buffer" and not (slot.get("media_id") or slot.get("post_id")):
+                # posted through Buffer without a platform id: this is that post, not a duplicate
+                slot["media_id" if pf == "instagram" else "post_id"] = str(pid)
+            elif slot and slot.get("status") == "published":
                 slot.setdefault("duplicates", []).append(rec)
             else:
                 e["platforms"][pf] = {"status": "published", "media_id" if pf == "instagram" else "post_id": str(pid), "posted_utc": src["posted_utc"], "note": "manual"}

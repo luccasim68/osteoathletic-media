@@ -162,7 +162,7 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - Lucca gave the explicit Go on 2026-12-17: automated posting starts on 2026-12-20 at 00:30 Berlin (Instagram + YouTube via Windsor, TikTok via Buffer). The daily task trig_01KQEkeA2S1PfFcYLBj2jjwc is ENABLED; the "DISABLED until Lucca says Go" line below is historical.
 - Schedule: CRON_TZ=Europe/Berlin 30 0 * * * (daily, no end date; switched 2026-12-20 after the first good run, Lucca's OK).
 - Lucca's manual posts of queue reels before the Go (OA-501 on Instagram and TikTok, OA-503 on TikTok) are handled by reconcile.py (exit 2 -> next item). From 2026-12-19 Lucca posts no queue reels by hand: Windsor data can be about 2 h old, so a late manual post could be missed by the duplicate check.
-- Windsor is on a 30-day trial that ends by about 2027-01-01; after it the free plan allows 1 data source (3 are needed). If Windsor calls fail with a plan or limit error: halt that platform and tell Lucca.
+- Windsor is on a 30-day trial that ends by about 2027-01-01; after it the free plan allows 1 data source (3 are needed). If Windsor calls fail with a plan or limit error: see "Windsor outage" (no halt).
 - Buffer API credits showed balance 0 on 2026-12-17. If create_post is refused for credits: halt tiktok only.
 
 ## Launch 2026-12-09
@@ -174,9 +174,17 @@ See experiments.json. Running from the first post after the Go: E01 (moving vs s
 - TikTok pack 1 (TikTok Studio) is obsolete once the Buffer pilot passes. Do not schedule it in parallel.
 - Weekly check: trig_0175jDYrfS1N64S2o4A8DovX (Mon 10:13).
 
+## Windsor outage (2026-12-29, Lucca: posting must keep running by itself)
+Applies when Windsor refuses a call with a clear plan, trial, data-source, quota, limit or sign-in error, on a read or on the publish call itself. Such a refusal means nothing was published.
+- Never halt a platform for it. If a "publishing" entry was already written for the refused publish, remove it again (commit + push). A timeout or an unclear answer is NOT a refusal: that stays "uncertain" + halt.
+- Duplicate check without Windsor: use posted.json plus Buffer list_posts (status sent and error, last 30 days) of the platform's Buffer channel to build live.json. TikTok goes on this way.
+- Instagram and YouTube: list_channels. If platforms.json <p>.buffer_fallback.channel_rule is met, publish tonight's item once through Buffer: same steps as TikTok, with <p>.buffer_fallback.create_post, posted.json "via": "buffer", buffer_post_id, url. Store media_id/post_id only if Buffer returns the platform's own id. First Buffer post on a platform: ask Lucca in the report to look at it; do not wait for the answer.
+- No such channel: skip the platform tonight, no halt, no failed entry. Say in the first line of the report and in the push message: "Windsor aus: Instagram/YouTube in Buffer verbinden oder Windsor upgraden". The next night tries again by itself.
+- Never use both ways for the same reel on the same platform.
+
 ## Posting gate (2026-12-15, ChatGPT final review)
 - Before publishing, every run executes `python3 tools/plan_run.py --json plan.json`. It may publish only where action == "post", only the item named there, once. Skip reasons: disabled, halted, recovery, pilot_wait, pause_day, empty, blocked.
-- An uncleared preflight REVIEW blocks a reel. Accepted findings are listed per reel in meta/review_ok.json (only after reading the caption).
+- An uncleared preflight REVIEW blocks that reel, not the queue (since 2026-12-29): plan_run passes it over, keeps its place and posts the next clean reel. Accepted findings are listed per reel in meta/review_ok.json (only after reading the caption).
 - TikTok via Buffer: after the first automated post, TikTok waits (pilot_wait) until Lucca confirms public + AI label visible + right account and posted.json gets verified_by_lucca true.
 - Tests: `python3 tests/test_plan_run.py` (no platform calls). Checklist: docs/GO_CHECKLIST_2026-12-15.md.
 - First 7 days after Go: no architecture changes, no new automations/accounts/formats; fix, document, measure. Day 7: reliability only, no winner formats.
