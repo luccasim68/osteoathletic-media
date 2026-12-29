@@ -637,9 +637,12 @@
    "first_line": "⏱️ Gait speed test: how long do you need to walk 13 feet at your normal pace?",
    "platforms": {
     "instagram": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-29T23:35:15Z",
-     "via": "windsor"
+     "via": "windsor",
+     "media_id": "17935060683425896",
+     "posted_utc": "2026-12-29T23:36:55Z",
+     "url": "https://www.instagram.com/reel/DhjRW93Hrif/"
     }
    }
   }
