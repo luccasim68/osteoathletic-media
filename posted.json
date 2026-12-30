@@ -675,6 +675,11 @@
      "media_id": "18247042501317732",
      "posted_utc": "2026-12-30T23:39:55Z",
      "url": "https://www.instagram.com/reel/Dhl2le_wpoS/"
+    },
+    "tiktok": {
+     "status": "publishing",
+     "started_utc": "2026-12-30T23:41:03Z",
+     "via": "buffer"
     }
    }
   }
