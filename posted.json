@@ -677,10 +677,13 @@
      "url": "https://www.instagram.com/reel/Dhl2le_wpoS/"
     },
     "tiktok": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-30T23:41:03Z",
      "via": "buffer",
-     "buffer_post_id": "6b35969c066df54c82c64c12"
+     "buffer_post_id": "6b35969c066df54c82c64c12",
+     "post_id": "7725246383896136993",
+     "posted_utc": "2026-12-30T23:42:59Z",
+     "url": "https://tiktok.com/@osteoathletic/video/7725246383896136993"
     }
    }
   }
