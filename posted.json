@@ -692,10 +692,13 @@
    "first_line": "⚖️ Dizzy when you roll over in bed? A simple head maneuver stopped it in 56 % of people.",
    "platforms": {
     "tiktok": {
-     "status": "publishing",
+     "status": "published",
      "started_utc": "2026-12-31T23:38:51Z",
      "via": "buffer",
-     "buffer_post_id": "6b36e79e57624d7ef774b94a"
+     "buffer_post_id": "6b36e79e57624d7ef774b94a",
+     "post_id": "7725616981050690849",
+     "posted_utc": "2026-12-31T23:40:53Z",
+     "url": "https://tiktok.com/@osteoathletic/video/7725616981050690849"
     }
    }
   }
