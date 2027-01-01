@@ -701,6 +701,17 @@
      "url": "https://tiktok.com/@osteoathletic/video/7725616981050690849"
     }
    }
+  },
+  {
+   "id": "OA-535",
+   "first_line": "⚖️ Exercise and falls after 65: 108 trials, 23 % fewer falls.",
+   "platforms": {
+    "tiktok": {
+     "status": "publishing",
+     "started_utc": "2027-01-01T23:34:58Z",
+     "via": "buffer"
+    }
+   }
   }
  ]
 }
